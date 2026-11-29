@@ -198,7 +198,7 @@ const fmt = new Intl.NumberFormat('en-US');
           projects.map((p) => {
             const external = p.href?.startsWith('http');
             return (
-              <li class:list={['project', 'reveal', { featured: p.gallery }]}>
+              <li class:list={['project', 'reveal', { featured: p.gallery || p.subprojects }]}>
                 <span class="kind">{p.kind}</span>
                 <h3>{p.title}</h3>
                 <p>{p.text}</p>
@@ -225,7 +225,34 @@ const fmt = new Intl.NumberFormat('en-US');
                     )}
                   </div>
                 )}
+                {p.caseStudy && (
+                  <div class="project-detail">
+                    {p.caseStudy.map((s) => (
+                      <div class:list={{ wide: s.wide }}>
+                        <h4>{s.heading}</h4>
+                        <ul>{s.items.map((x) => <li>{x}</li>)}</ul>
+                      </div>
+                    ))}
+                    {p.note && !p.goal && <p class="wide project-note">{p.note}</p>}
+                  </div>
+                )}
                 {p.gallery && <ProjectGallery title={p.title} dir={p.gallery.dir} images={p.gallery.images} />}
+                {p.subprojects?.map((sp) => (
+                  <section class="subproject" aria-label={`${p.title}: ${sp.label}`}>
+                    <p class="sub-label">{sp.label}</p>
+                    <p class="kind">{sp.kind}</p>
+                    <p>{sp.text}</p>
+                    <div class="project-detail">
+                      {sp.sections.map((s) => (
+                        <div class:list={{ wide: s.wide }}>
+                          <h4>{s.heading}</h4>
+                          <ul>{s.items.map((x) => <li>{x}</li>)}</ul>
+                        </div>
+                      ))}
+                    </div>
+                    <ProjectGallery title={`${p.title} ${sp.label}`} dir={sp.gallery.dir} images={sp.gallery.images} />
+                  </section>
+                ))}
                 <ul class="tags" aria-label="Technologies">
                   {p.tags.map((t) => <li>{t}</li>)}
                 </ul>

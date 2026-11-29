@@ -1307,6 +1307,30 @@ form.contact {
 .project-detail .wide {
   grid-column: 1 / -1;
 }
+.project-detail .project-note {
+  margin-top: 0;
+  font-size: 14px;
+}
+
+/* Sub-projects (e.g. Power BI and Tableau under one case study) */
+.subproject {
+  margin-top: 32px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+.subproject .sub-label {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 4px 14px;
+  border: 1px solid var(--accent-ink);
+  border-radius: 999px;
+  color: var(--accent-ink);
+  font: 500 14px/1.4 var(--font-mono);
+  letter-spacing: 0.04em;
+}
+.subproject > .kind {
+  margin-top: 4px;
+}
 
 /* Headings and intros marked .fit stay on one line from tablet width up (.fit-lg
    from 1024px, for text too long to read on one line at tablet-portrait width).
