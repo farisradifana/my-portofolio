@@ -947,8 +947,8 @@
     "work_type": "",
     "seniority": "",
     "source_url": "",
-    "status": "Applied",
-    "last_update": "2026-11-19",
+    "status": "Rejected",
+    "last_update": "2026-11-29",
     "notes": ""
   },
   {
@@ -1920,6 +1920,20 @@
   {
     "id": "app-0138",
     "applied_at": "2026-11-24",
+    "company": "SR 2",
+    "role": "Data Analyst",
+    "platform": "indeed",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-24",
+    "notes": ""
+  },
+  {
+    "id": "app-0139",
+    "applied_at": "2026-11-24",
     "company": "RS",
     "role": "Associate Data Analyst",
     "platform": "smartrecruiters",
@@ -1932,7 +1946,7 @@
     "notes": ""
   },
   {
-    "id": "app-0139",
+    "id": "app-0140",
     "applied_at": "2026-11-24",
     "company": "OTS",
     "role": "Program Data Analyst",
@@ -1946,7 +1960,7 @@
     "notes": ""
   },
   {
-    "id": "app-0140",
+    "id": "app-0141",
     "applied_at": "2026-11-24",
     "company": "EA",
     "role": "Analyst, Intelligence Solutions",
@@ -1960,7 +1974,7 @@
     "notes": ""
   },
   {
-    "id": "app-0141",
+    "id": "app-0142",
     "applied_at": "2026-11-24",
     "company": "CL 2",
     "role": "Healthcare Data Analyst",
@@ -1974,7 +1988,7 @@
     "notes": ""
   },
   {
-    "id": "app-0142",
+    "id": "app-0143",
     "applied_at": "2026-11-24",
     "company": "JP",
     "role": "Data Insights Analyst",
@@ -1983,12 +1997,26 @@
     "work_type": "",
     "seniority": "",
     "source_url": "",
-    "status": "Applied",
-    "last_update": "2026-11-24",
+    "status": "Rejected",
+    "last_update": "2026-11-29",
     "notes": ""
   },
   {
-    "id": "app-0143",
+    "id": "app-0144",
+    "applied_at": "2026-11-25",
+    "company": "DY",
+    "role": "Analyst",
+    "platform": "indeed",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Rejected",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0145",
     "applied_at": "2026-11-25",
     "company": "CPI",
     "role": "Head of Sales Admin",
@@ -2002,7 +2030,7 @@
     "notes": ""
   },
   {
-    "id": "app-0144",
+    "id": "app-0146",
     "applied_at": "2026-11-25",
     "company": "CPI",
     "role": "Data Analyst - Supply Chain Management",
@@ -2016,7 +2044,7 @@
     "notes": ""
   },
   {
-    "id": "app-0145",
+    "id": "app-0147",
     "applied_at": "2026-11-25",
     "company": "T*",
     "role": "Business Intelligence Analyst - Yogyakarta",
@@ -2030,7 +2058,7 @@
     "notes": ""
   },
   {
-    "id": "app-0146",
+    "id": "app-0148",
     "applied_at": "2026-11-25",
     "company": "CPI",
     "role": "Overseas Purchase Admin",
@@ -2044,7 +2072,7 @@
     "notes": ""
   },
   {
-    "id": "app-0147",
+    "id": "app-0149",
     "applied_at": "2026-11-25",
     "company": "CPI",
     "role": "Admin Statistik Farm",
@@ -2058,7 +2086,7 @@
     "notes": ""
   },
   {
-    "id": "app-0148",
+    "id": "app-0150",
     "applied_at": "2026-11-26",
     "company": "CPI",
     "role": "AI Engineer",
@@ -2072,7 +2100,7 @@
     "notes": ""
   },
   {
-    "id": "app-0149",
+    "id": "app-0151",
     "applied_at": "2026-11-26",
     "company": "LD",
     "role": "Business Intelligence Analyst",
@@ -2081,12 +2109,12 @@
     "work_type": "",
     "seniority": "",
     "source_url": "",
-    "status": "Applied",
-    "last_update": "2026-11-26",
+    "status": "Rejected",
+    "last_update": "2026-11-29",
     "notes": ""
   },
   {
-    "id": "app-0150",
+    "id": "app-0152",
     "applied_at": "2026-11-26",
     "company": "PT. WII",
     "role": "Market Data Analyst",
@@ -2100,7 +2128,7 @@
     "notes": ""
   },
   {
-    "id": "app-0151",
+    "id": "app-0153",
     "applied_at": "2026-11-26",
     "company": "AL",
     "role": "SFE Data Analyst",
@@ -2114,7 +2142,7 @@
     "notes": ""
   },
   {
-    "id": "app-0152",
+    "id": "app-0154",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Data Analyst - Business Intelligence, Marketplace",
@@ -2128,7 +2156,7 @@
     "notes": ""
   },
   {
-    "id": "app-0153",
+    "id": "app-0155",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Business Intelligence Executive - Marketplace",
@@ -2142,7 +2170,7 @@
     "notes": ""
   },
   {
-    "id": "app-0154",
+    "id": "app-0156",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Business Intelligence Assistant Manager - SP 2",
@@ -2156,7 +2184,7 @@
     "notes": ""
   },
   {
-    "id": "app-0155",
+    "id": "app-0157",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Business Intelligence Executive - Business Intelligence, SPX Express",
@@ -2170,7 +2198,7 @@
     "notes": ""
   },
   {
-    "id": "app-0156",
+    "id": "app-0158",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Business Intelligence Executive - Business Intelligence, Quality",
@@ -2184,7 +2212,7 @@
     "notes": ""
   },
   {
-    "id": "app-0157",
+    "id": "app-0159",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Data Analyst - SG Business Intelligence",
@@ -2198,7 +2226,7 @@
     "notes": ""
   },
   {
-    "id": "app-0158",
+    "id": "app-0160",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Data Analyst, Fulfilled Business (SP 2)",
@@ -2212,7 +2240,7 @@
     "notes": ""
   },
   {
-    "id": "app-0159",
+    "id": "app-0161",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Data Analyst (SP 2)",
@@ -2226,7 +2254,7 @@
     "notes": ""
   },
   {
-    "id": "app-0160",
+    "id": "app-0162",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Data Analyst - Business Intelligence, Marketplace",
@@ -2240,7 +2268,7 @@
     "notes": ""
   },
   {
-    "id": "app-0161",
+    "id": "app-0163",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Business Intelligence Executive - Business Intelligence, SPX Express",
@@ -2254,7 +2282,7 @@
     "notes": ""
   },
   {
-    "id": "app-0162",
+    "id": "app-0164",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Business Intelligence Analyst SBS Performance - Business Intelligence & Planning, SP 2",
@@ -2268,7 +2296,7 @@
     "notes": ""
   },
   {
-    "id": "app-0163",
+    "id": "app-0165",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Data Analyst, Scommerce",
@@ -2282,7 +2310,7 @@
     "notes": ""
   },
   {
-    "id": "app-0164",
+    "id": "app-0166",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Data Analyst (SPX Express)",
@@ -2296,7 +2324,7 @@
     "notes": ""
   },
   {
-    "id": "app-0165",
+    "id": "app-0167",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Data Analyst, Business Intelligence - SPX Express",
@@ -2310,7 +2338,7 @@
     "notes": ""
   },
   {
-    "id": "app-0166",
+    "id": "app-0168",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Data Analyst, Regional Business Intelligence & Planning",
@@ -2324,7 +2352,7 @@
     "notes": ""
   },
   {
-    "id": "app-0167",
+    "id": "app-0169",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Data Analyst, ShopeeFood",
@@ -2338,7 +2366,7 @@
     "notes": ""
   },
   {
-    "id": "app-0168",
+    "id": "app-0170",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Reporting and Analytics Specialist, Business Intelligence",
@@ -2352,7 +2380,7 @@
     "notes": ""
   },
   {
-    "id": "app-0169",
+    "id": "app-0171",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Regional Business Intelligence (SP 2)",
@@ -2366,7 +2394,7 @@
     "notes": ""
   },
   {
-    "id": "app-0170",
+    "id": "app-0172",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Data Analyst - Fulfillment, Business Intelligence , Scommerce",
@@ -2380,7 +2408,7 @@
     "notes": ""
   },
   {
-    "id": "app-0171",
+    "id": "app-0173",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Data Analyst, Regional Business Intelligence & Planning",
@@ -2394,7 +2422,7 @@
     "notes": ""
   },
   {
-    "id": "app-0172",
+    "id": "app-0174",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Business Performance and Analytics (ShopeeFood)",
@@ -2408,7 +2436,7 @@
     "notes": ""
   },
   {
-    "id": "app-0173",
+    "id": "app-0175",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Data Analyst, Business Intelligence",
@@ -2422,7 +2450,7 @@
     "notes": ""
   },
   {
-    "id": "app-0174",
+    "id": "app-0176",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Data Intelligence (SPX Express)",
@@ -2436,7 +2464,7 @@
     "notes": ""
   },
   {
-    "id": "app-0175",
+    "id": "app-0177",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Business Intelligence Developer",
@@ -2450,7 +2478,7 @@
     "notes": ""
   },
   {
-    "id": "app-0176",
+    "id": "app-0178",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Business Intelligence Analyst",
@@ -2464,7 +2492,7 @@
     "notes": ""
   },
   {
-    "id": "app-0177",
+    "id": "app-0179",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Associate, Data Analytics - ShopeeFood (Demand Planning)",
@@ -2478,7 +2506,7 @@
     "notes": ""
   },
   {
-    "id": "app-0178",
+    "id": "app-0180",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Business Intelligence (SP 2) Fresh Graduate",
@@ -2492,7 +2520,7 @@
     "notes": ""
   },
   {
-    "id": "app-0179",
+    "id": "app-0181",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Business Intelligence Analyst - Business Intelligence & Planning, SP 2",
@@ -2506,7 +2534,7 @@
     "notes": ""
   },
   {
-    "id": "app-0180",
+    "id": "app-0182",
     "applied_at": "2026-11-27",
     "company": "TT",
     "role": "TT Shop - Business Intelligence, Seller Management (E-commerce) - Thailand",
@@ -2517,6 +2545,370 @@
     "source_url": "",
     "status": "Applied",
     "last_update": "2026-11-27",
+    "notes": ""
+  },
+  {
+    "id": "app-0183",
+    "applied_at": "2026-11-28",
+    "company": "PT. GDNBG",
+    "role": "Sales Business Analyst",
+    "platform": "darwinbox",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-28",
+    "notes": ""
+  },
+  {
+    "id": "app-0184",
+    "applied_at": "2026-11-29",
+    "company": "RD",
+    "role": "Data Analyst",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0185",
+    "applied_at": "2026-11-29",
+    "company": "ZG",
+    "role": "MY - CS - Data Analyst",
+    "platform": "workable",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0186",
+    "applied_at": "2026-11-29",
+    "company": "TI",
+    "role": "Data Analyst",
+    "platform": "workable",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0187",
+    "applied_at": "2026-11-29",
+    "company": "SE 2",
+    "role": "Operation Data Analyst",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0188",
+    "applied_at": "2026-11-29",
+    "company": "TT 2",
+    "role": "Business Intelligence Analyst (SQL/ Power BI)",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0189",
+    "applied_at": "2026-11-29",
+    "company": "MS",
+    "role": "Data Analyst",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0190",
+    "applied_at": "2026-11-29",
+    "company": "SP",
+    "role": "Sales & Data Analyst",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0191",
+    "applied_at": "2026-11-29",
+    "company": "VC",
+    "role": "Analyst, Data Operations",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0192",
+    "applied_at": "2026-11-29",
+    "company": "PASS",
+    "role": "Immediate Opening for Data Analyst",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0193",
+    "applied_at": "2026-11-29",
+    "company": "FK",
+    "role": "Data Analyst",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0194",
+    "applied_at": "2026-11-29",
+    "company": "APPBP",
+    "role": "Commercial Data Analyst (MNC Pharma)",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0195",
+    "applied_at": "2026-11-29",
+    "company": "VC",
+    "role": "Analyst, Planning Operations",
+    "platform": "workday",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0196",
+    "applied_at": "2026-11-29",
+    "company": "SMB",
+    "role": "Business Data Analyst",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0197",
+    "applied_at": "2026-11-29",
+    "company": "EBI",
+    "role": "Commercial Business Analyst",
+    "platform": "teamtailor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0198",
+    "applied_at": "2026-11-29",
+    "company": "AC",
+    "role": "BI Developer / Data Analyst / Data Engineer - AI agents",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0199",
+    "applied_at": "2026-11-29",
+    "company": "SA",
+    "role": "Senior Data Analyst",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Rejected",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0200",
+    "applied_at": "2026-11-29",
+    "company": "VBM",
+    "role": "Data Analyst",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0201",
+    "applied_at": "2026-11-29",
+    "company": "FK",
+    "role": "Data Analytics Engineer",
+    "platform": "workable",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0202",
+    "applied_at": "2026-11-29",
+    "company": "RI",
+    "role": "Operations Data Analyst (Subang)",
+    "platform": "workable",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0203",
+    "applied_at": "2026-11-29",
+    "company": "SMB",
+    "role": "Data Analyst",
+    "platform": "recooty",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0204",
+    "applied_at": "2026-11-29",
+    "company": "GH",
+    "role": "Data Analytics & AI Product Analyst",
+    "platform": "smartrecruiters",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0205",
+    "applied_at": "2026-11-29",
+    "company": "SV",
+    "role": "Data Analyst",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0206",
+    "applied_at": "2026-11-29",
+    "company": "APPBP",
+    "role": "Data Analyst (US MNC)",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0207",
+    "applied_at": "2026-11-29",
+    "company": "NR",
+    "role": "Data Analyst Engineer",
+    "platform": "workday",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0208",
+    "applied_at": "2026-11-29",
+    "company": "KE",
+    "role": "Data Intelligence Analyst",
+    "platform": "teamtailor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-29",
     "notes": ""
   }
 ]
