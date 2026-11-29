@@ -1,0 +1,158 @@
+// Interface strings for the home page and layout, per language.
+// Content (experience, projects, ...) lives in src/data/site.ts (English) and
+// src/data/site-id.ts (Indonesian); this file holds only the page chrome.
+// `fit` values are the text width in em for headings marked .fit / .fit-lg
+// (see global.css); re-measure them when the text changes.
+
+export type Lang = 'en' | 'id';
+export const langs: Lang[] = ['en', 'id'];
+
+/** Home path per language. */
+export const homePath: Record<Lang, string> = { en: '/', id: '/id/' };
+
+export const ui = {
+  en: {
+    htmlLang: 'en',
+    ogLocale: 'en_US',
+    langName: 'English',
+    switchLabel: 'Baca dalam Bahasa Indonesia',
+    skip: 'Skip to content',
+    homeLabel: 'home',
+    primaryNav: 'Primary',
+    downloadCv: 'Download CV',
+    openMenu: 'Open menu',
+    themeToLight: 'Switch to light theme',
+    backToTop: 'Back to top',
+    languageNav: 'Language',
+    role: 'DATA ANALYST · BUSINESS INTELLIGENCE · AUTOMATION',
+    viewWork: 'View my work',
+    contactMe: 'Contact me',
+    portraitAlt: 'Faris Radifan Ahmad at a desk with a laptop and a mug, a warm pendant lamp behind him',
+    about: { eyebrow: 'About', title: 'Analyst Behind Planning and Field Strategy' },
+    expertise: {
+      eyebrow: 'Expertise',
+      title: 'Turning data into action.',
+      lede: 'Combining analytical thinking, business understanding, and technology to create meaningful impact.',
+      ledeFit: 49.5,
+    },
+    experience: {
+      eyebrow: 'Experience',
+      title: 'Turning telecom experience into business impact.',
+      titleFit: 24.5,
+      lede: 'From network engineering and field operations to commercial analytics, sales distribution, and business planning at Indosat Ooredoo Hutchison.',
+      ledeFit: 70.8,
+      otherWork: 'Other Work',
+      education: 'Education',
+      certifications: 'Certifications and courses',
+    },
+    projects: {
+      eyebrow: 'Projects',
+      title: 'Turning ideas into real-world solutions.',
+      titleFit: 19.2,
+      goal: 'Goal',
+      infrastructure: 'Infrastructure',
+      flow: 'Flow',
+      automation: 'Automation',
+      technologies: 'Technologies',
+    },
+    skills: {
+      eyebrow: 'Skills',
+      title: 'Tools Capability',
+      percent: 'percent',
+      note: 'Percentages are self-assessed.',
+      core: 'Core skills',
+      languages: 'Languages',
+    },
+    beyond: { eyebrow: 'Beyond Work' },
+    contact: {
+      eyebrow: 'Contact',
+      title: 'Hiring for a data, intelligence, or AI role?',
+      lede: 'I am available now and open to remote, hybrid or on-site work. Send a message or email me directly.',
+      cv: 'Download CV (PDF)',
+      socials: 'Social profiles',
+      newTab: 'opens in a new tab',
+      name: 'Name',
+      email: 'Email',
+      message: 'Message',
+      honeypot: 'Leave this field empty',
+      send: 'Send message',
+    },
+    closingLabel: 'Closing note',
+    quote:
+      '“Nothing is beyond learning when you have the willingness to understand. Keep a positive attitude, stay humble, and never stop growing. God bless.”',
+    lightbox: { label: 'Image viewer', close: 'Close image viewer', prev: 'Previous image', next: 'Next image' },
+  },
+  id: {
+    htmlLang: 'id',
+    ogLocale: 'id_ID',
+    langName: 'Bahasa Indonesia',
+    switchLabel: 'Read in English',
+    skip: 'Langsung ke konten',
+    homeLabel: 'beranda',
+    primaryNav: 'Utama',
+    downloadCv: 'Unduh CV',
+    openMenu: 'Buka menu',
+    themeToLight: 'Ganti ke tema terang',
+    backToTop: 'Kembali ke atas',
+    languageNav: 'Bahasa',
+    role: 'DATA ANALYST · BUSINESS INTELLIGENCE · OTOMASI',
+    viewWork: 'Lihat karya saya',
+    contactMe: 'Hubungi saya',
+    portraitAlt: 'Faris Radifan Ahmad di meja kerja dengan laptop dan mug, lampu gantung hangat di belakangnya',
+    about: { eyebrow: 'Tentang', title: 'Analis di Balik Perencanaan dan Strategi Lapangan' },
+    expertise: {
+      eyebrow: 'Keahlian',
+      title: 'Mengubah data menjadi aksi.',
+      lede: 'Memadukan pola pikir analitis, pemahaman bisnis, dan teknologi untuk menciptakan dampak nyata.',
+      ledeFit: 48.9,
+    },
+    experience: {
+      eyebrow: 'Pengalaman',
+      title: 'Dari pengalaman telekomunikasi ke dampak bisnis.',
+      titleFit: 24.9,
+      lede: 'Dari rekayasa jaringan dan operasi lapangan hingga analitik komersial, distribusi penjualan, dan perencanaan bisnis di Indosat Ooredoo Hutchison.',
+      ledeFit: 72,
+      otherWork: 'Karya Lainnya',
+      education: 'Pendidikan',
+      certifications: 'Sertifikasi dan kursus',
+    },
+    projects: {
+      eyebrow: 'Proyek',
+      title: 'Mengubah ide menjadi solusi nyata.',
+      titleFit: 17.7,
+      goal: 'Tujuan',
+      infrastructure: 'Infrastruktur',
+      flow: 'Alur',
+      automation: 'Otomasi',
+      technologies: 'Teknologi',
+    },
+    skills: {
+      eyebrow: 'Kemampuan',
+      title: 'Penguasaan Tools',
+      percent: 'persen',
+      note: 'Persentase berdasarkan penilaian pribadi.',
+      core: 'Kemampuan utama',
+      languages: 'Bahasa',
+    },
+    beyond: { eyebrow: 'Di Luar Pekerjaan' },
+    contact: {
+      eyebrow: 'Kontak',
+      title: 'Mencari talenta untuk posisi data, intelligence, atau AI?',
+      lede: 'Saya siap bekerja sekarang, secara remote, hybrid, maupun on-site. Kirim pesan atau email saya langsung.',
+      cv: 'Unduh CV (PDF)',
+      socials: 'Profil media sosial',
+      newTab: 'terbuka di tab baru',
+      name: 'Nama',
+      email: 'Email',
+      message: 'Pesan',
+      honeypot: 'Biarkan kolom ini kosong',
+      send: 'Kirim pesan',
+    },
+    closingLabel: 'Catatan penutup',
+    quote:
+      '“Tidak ada yang mustahil dipelajari selama ada kemauan untuk memahami. Tetap berpikir positif, rendah hati, dan jangan berhenti berkembang. Tuhan memberkati.”',
+    lightbox: { label: 'Penampil gambar', close: 'Tutup penampil gambar', prev: 'Gambar sebelumnya', next: 'Gambar berikutnya' },
+  },
+} as const;
+
+export type UI = (typeof ui)[Lang];

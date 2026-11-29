@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://farisradifana.my.id/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://farisradifana.my.id/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://farisradifana.my.id/id/" />
+  </url>
+  <url>
+    <loc>https://farisradifana.my.id/id/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://farisradifana.my.id/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://farisradifana.my.id/id/" />
   </url>
 </urlset>

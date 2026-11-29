@@ -283,6 +283,34 @@ h3 {
   align-items: center;
   gap: 8px;
 }
+/* Language switch: EN | ID, the current one highlighted. */
+.lang-switch {
+  display: flex;
+  align-items: center;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font: 500 12px/1 var(--font-mono);
+  letter-spacing: 0.06em;
+}
+.lang-switch a,
+.lang-switch span {
+  display: grid;
+  place-items: center;
+  min-width: 36px;
+  height: 30px;
+  padding: 0 8px;
+  border-radius: 999px;
+  color: var(--muted);
+  text-decoration: none;
+}
+.lang-switch a:hover {
+  color: var(--text);
+}
+.lang-switch [aria-current='page'] {
+  background: var(--accent);
+  color: var(--on-accent);
+}
 .icon-btn {
   display: grid;
   place-items: center;

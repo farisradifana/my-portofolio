@@ -3,8 +3,10 @@ import '../styles/global.css';
 import interUrl from '../assets/inter.woff2?url';
 import groteskUrl from '../assets/space-grotesk.woff2?url';
 import Icon from '../components/Icon.astro';
-import { nav, site } from '../data/site';
+import { site } from '../data/site';
+import { getContent } from '../data/content';
 import { socials } from '../data/socials';
+import { type Lang, langs, ui } from '../i18n/ui';
 
 interface Props {
   title?: string;
@@ -12,9 +14,14 @@ interface Props {
   /** Path of this page, used for the canonical URL. */
   path?: string;
   noindex?: boolean;
+  lang?: Lang;
+  /** Path of this page in every language; adds hreflang links and the language switch. */
+  alternates?: Record<Lang, string>;
 }
-const { title = site.title, description = site.description, path = '/', noindex = false } = Astro.props;
-const canonical = new URL(path, site.url).href;
+const { title = site.title, description = site.description, path, noindex = false, lang = 'en', alternates } = Astro.props;
+const t = ui[lang];
+const { nav } = getContent(lang);
+const canonical = new URL(path ?? alternates?.[lang] ?? '/', site.url).href;
 const ogImage = new URL('/og.png', site.url).href;
 
 const jsonLd = {
@@ -27,7 +34,7 @@ const jsonLd = {
       url: site.url,
       image: ogImage,
       jobTitle: 'Data Analyst',
-      description: site.description,
+      description,
       email: `mailto:${site.email}`,
       address: { '@type': 'PostalAddress', addressLocality: 'Yogyakarta', addressCountry: 'ID' },
       alumniOf: { '@type': 'CollegeOrUniversity', name: 'Telkom University' },
@@ -37,9 +44,9 @@ const jsonLd = {
     {
       '@type': 'ProfilePage',
       '@id': `${site.url}/#profile`,
-      url: site.url,
-      name: site.title,
-      inLanguage: 'en',
+      url: canonical,
+      name: title,
+      inLanguage: lang,
       mainEntity: { '@id': `${site.url}/#person` },
     },
   ],
@@ -47,7 +54,7 @@ const jsonLd = {
 ---
 
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang={t.htmlLang} data-theme="dark">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -60,9 +67,19 @@ const jsonLd = {
     <link rel="preload" href={interUrl} as="font" type="font/woff2" crossorigin />
     <script is:inline src="/theme-init.js"></script>
     {
+      !noindex &&
+        alternates && (
+          <>
+            {langs.map((l) => <link rel="alternate" hreflang={l} href={new URL(alternates[l], site.url).href} />)}
+            <link rel="alternate" hreflang="x-default" href={new URL(alternates.en, site.url).href} />
+          </>
+        )
+    }
+    {
       !noindex && (
         <>
           <meta property="og:type" content="profile" />
+          <meta property="og:locale" content={t.ogLocale} />
           <meta property="og:site_name" content={site.name} />
           <meta property="og:title" content={title} />
           <meta property="og:description" content={description} />
@@ -82,24 +99,39 @@ const jsonLd = {
     }
   </head>
   <body>
-    <a class="skip" href="#main">Skip to content</a>
+    <a class="skip" href="#main">{t.skip}</a>
     <header class="nav">
       <div class="wrap">
-        <a class="brand" href="/#home" aria-label={`${site.name}, home`}>F<span>R</span></a>
-        <nav aria-label="Primary">
+        <a class="brand" href={`${alternates?.[lang] ?? '/'}#home`} aria-label={`${site.name}, ${t.homeLabel}`}>F<span>R</span></a>
+        <nav aria-label={t.primaryNav}>
           <ul class="nav-links" id="nav-links">
             {nav.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
           </ul>
         </nav>
         <div class="nav-actions">
-          <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label="Switch to light theme">
+          {
+            alternates && (
+              <nav class="lang-switch" aria-label={t.languageNav}>
+                {langs.map((l) =>
+                  l === lang ? (
+                    <span aria-current="page" lang={ui[l].htmlLang} title={ui[l].langName}>{l.toUpperCase()}</span>
+                  ) : (
+                    <a href={alternates[l]} hreflang={l} lang={ui[l].htmlLang} title={t.switchLabel} aria-label={t.switchLabel}>
+                      {l.toUpperCase()}
+                    </a>
+                  ),
+                )}
+              </nav>
+            )
+          }
+          <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-label={t.themeToLight}>
             <Icon name="sun" class="sun" />
             <Icon name="moon" class="moon" />
           </button>
           <a class="btn btn-primary nav-cta" href={site.cv} download>
-            <Icon name="download" />Download CV
+            <Icon name="download" />{t.downloadCv}
           </a>
-          <button class="icon-btn menu-btn" type="button" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <button class="icon-btn menu-btn" type="button" id="menu-btn" aria-label={t.openMenu} aria-expanded="false" aria-controls="nav-links">
             <Icon name="menu" />
           </button>
         </div>
@@ -113,7 +145,7 @@ const jsonLd = {
     <footer class="footer">
       <div class="wrap">
         <p>© {new Date().getFullYear()} {site.name}</p>
-        <a href="#main" class="btn btn-ghost"><Icon name="arrow-up" />Back to top</a>
+        <a href="#main" class="btn btn-ghost"><Icon name="arrow-up" />{t.backToTop}</a>
       </div>
     </footer>
 

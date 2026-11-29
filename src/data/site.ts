@@ -43,7 +43,7 @@ export const about = {
   values: [
     {
       icon: 'chart-line',
-      title: 'Decisions first',
+      title: 'Decision-Oriented',
       text: 'KPI, revenue and target reports built around the question a manager needs answered.',
     },
     {
@@ -53,8 +53,8 @@ export const about = {
     },
     {
       icon: 'map-pinned',
-      title: 'Checked in the field',
-      text: 'Field visits across rural Central Java to compare what the numbers say with what the market shows.',
+      title: 'Field Analysis and Observation',
+      text: 'Observing market conditions first-hand to validate data, identify potential and understand operational challenges.',
     },
   ],
 };
@@ -68,7 +68,7 @@ export const expertise = [
   {
     icon: 'layout-dashboard',
     title: 'Business Intelligence',
-    text: 'Dashboards in Power BI and Tableau for target achievement, outlet productivity and area performance.',
+    text: 'Dashboards in Power BI and Tableau for target achievement, productivity, strategy and area performance.',
   },
   {
     icon: 'database',
@@ -88,7 +88,7 @@ export const expertise = [
   {
     icon: 'bot',
     title: 'AI-Powered Workflow',
-    text: 'AI features and usage analytics built into products, such as the Kata10 learning platform.',
+    text: 'AI features and usage analytics built into projects, portfolios and work-support tools.',
   },
 ];
 
@@ -351,7 +351,8 @@ export const projects: Project[] = [
             heading: 'Data model',
             items: [
               '23 tables and 38 relationships (one inactive). 21 tables run in DirectQuery; the Date and Branch dimensions are imported.',
-              '51 DAX measures in display folders per area, added through the Power BI Modeling MCP. No tables or columns were changed.',
+              '51 DAX measures in display folders per area, added through the Power BI Modeling MCP.',
+              'No tables or columns were changed.',
               'Inventory measures are semi-additive: they read the latest snapshot in the current filter context.',
             ],
           },
@@ -535,7 +536,7 @@ export const projects: Project[] = [
   {
     title: 'AI Job Apply Automation',
     kind: 'Python CLI with a browser agent · 2026',
-    text: 'Finds jobs, scores them against one candidate pack, verifies each on the real application page and records every result in a tracker. A job counts as applied only after the confirmation page is seen.',
+    text: 'Finds jobs, scores them against candidate criteria, verifies each on the real application page and records every result in a tracker. A job counts as applied only after the confirmation page is seen.',
     tags: ['Python', 'Automation', 'Scoring', 'Tracker'],
     href: '/blueprint/ai-job-apply/',
     linkLabel: 'View the system blueprint',
@@ -543,7 +544,7 @@ export const projects: Project[] = [
   {
     title: 'Portfolio and application analytics',
     kind: 'This site · 2026',
-    text: 'A static site on Cloudflare Workers with a job-application dashboard: KPIs, funnel, heatmap and insights computed from the tracker data. The public view is built from the real tracker, with company names shortened to initials.',
+    text: 'A static site on Cloudflare Workers with a job-application dashboard: KPIs, funnel, heatmap and insights computed from the tracker data. The public view is built from the real tracker of companies already applied to.',
     tags: ['Astro', 'TypeScript', 'Cloudflare Workers', 'SVG charts'],
     href: '/dashboard/',
     linkLabel: 'Open the dashboard',

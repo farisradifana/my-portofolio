@@ -1,11 +1,17 @@
 // Site-wide behavior: theme toggle, mobile menu, scroll reveal, stat counters, hero parallax.
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const root = document.documentElement;
+const isId = root.lang === 'id';
 
 // Theme toggle, persisted in localStorage (read back by /theme-init.js before paint).
 const themeBtn = document.getElementById('theme-toggle');
 const syncThemeLabel = () =>
-  themeBtn?.setAttribute('aria-label', `Switch to ${root.dataset.theme === 'light' ? 'dark' : 'light'} theme`);
+  themeBtn?.setAttribute(
+    'aria-label',
+    isId
+      ? `Ganti ke tema ${root.dataset.theme === 'light' ? 'gelap' : 'terang'}`
+      : `Switch to ${root.dataset.theme === 'light' ? 'dark' : 'light'} theme`,
+  );
 syncThemeLabel();
 themeBtn?.addEventListener('click', () => {
   const next = root.dataset.theme === 'light' ? 'dark' : 'light';
@@ -25,7 +31,7 @@ const links = document.getElementById('nav-links');
 const setMenu = (open: boolean) => {
   links?.classList.toggle('open', open);
   menuBtn?.setAttribute('aria-expanded', String(open));
-  menuBtn?.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  menuBtn?.setAttribute('aria-label', isId ? (open ? 'Tutup menu' : 'Buka menu') : open ? 'Close menu' : 'Open menu');
 };
 menuBtn?.addEventListener('click', () => setMenu(!links?.classList.contains('open')));
 links?.addEventListener('click', (e) => {
