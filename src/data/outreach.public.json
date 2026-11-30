@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-11-30T16:05:20+00:00",
+  "queued": 0,
+  "approved": 0,
+  "sent": 0,
+  "sent_24h": 0,
+  "followups_sent": 0,
+  "replied": 0,
+  "replied_24h": 0,
+  "positive": 0,
+  "negative": 0,
+  "no_reply": 0,
+  "open_threads": 0,
+  "reply_rate": null,
+  "by_tier": [],
+  "schema_version": 1
+}
