@@ -17,12 +17,14 @@ describe('gallery matching', () => {
     expect(matchFile('Trade 3.jpeg')).toEqual({ group: 'trade', rank: 1 });
     expect(matchFile('PORTO BUSPLAN 2.jpg')).toEqual({ group: 'busplan', rank: 2 });
     expect(matchFile('Busplan Champions 2023.jpg')).toEqual({ group: 'busplan', rank: 0 });
+    expect(matchFile('Sales 3.jpg')).toEqual({ group: 'sales', rank: 0 });
     expect(matchFile('holiday.png').group).toBe('other');
   });
 
   it('maps every real source file in the required order', () => {
     const files = readdirSync(new URL('../src/assets/gallery/', import.meta.url));
     const g = groupFiles(files);
+    expect(g.sales).toEqual(['Sales 1.jpg', 'Sales 2.jpg', 'Sales 3.jpg', 'Sales 4.jpg']);
     expect(g.rural).toEqual(['Region Team.jpg', 'Rural Region.jpg']);
     expect(g.prepaid).toEqual(['Porto Prepaid Region 1.jpg']);
     expect(g.trade).toEqual([

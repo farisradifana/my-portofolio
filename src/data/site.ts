@@ -118,6 +118,18 @@ export const experience: Employer[] = [
     company: 'PT Indosat Tbk',
     roles: [
       {
+        title: 'Staff Cluster Sales Executive',
+        period: 'Feb 2026 – Jun 2026',
+        gallery: 'sales',
+        points: [
+          'Managed sales and distribution performance for 3 Indonesia products within the assigned cluster.',
+          'Monitored outlet productivity, sales achievement, stock availability and product distribution.',
+          'Coordinated with distributors, sales teams and outlets to reach targets and market coverage.',
+          'Executed and monitored sales programs, promotions and trade activities to improve product penetration and revenue.',
+          'Analyzed cluster performance and found opportunities to improve sales productivity and distribution effectiveness.',
+        ],
+      },
+      {
         title: 'Staff Rural Distribution IM3',
         period: 'Dec 2024 – Jan 2026',
         gallery: 'rural',
@@ -134,11 +146,14 @@ export const experience: Employer[] = [
         points: [
           'Developed and managed trade programs end to end, from concept and proposal through to execution.',
           'Managed performance monitoring and payment processing, analyzing outlet productivity, revenue contribution, budgets and cost-to-revenue ratios with analytics and automation tools.',
+          'Managed program budgets, costs and cost-to-revenue ratios to keep spending efficient.',
+          'Prepared performance analysis and recommendations to improve sales and distribution.',
+          'Used PostgreSQL, Power BI, Power Query, Python and KNIME for data processing, monitoring, reporting and automation.',
         ],
       },
       {
         title: 'Staff Prepaid Operations & Budget Management 3ID',
-        period: 'Apr 2024 – May 2024',
+        period: 'Jan 2024 – May 2024',
         gallery: 'prepaid',
         points: [
           'Monitored regional operational budgets totaling IDR 2 billion a year and analyzed budget utilization, sales performance and KPI achievement.',
@@ -168,13 +183,14 @@ export const experience: Employer[] = [
         points: [
           'Monitored daily, weekly and monthly sales, distribution and operational performance.',
           'Collected, cleaned, processed and validated data for MIS reports and KPI monitoring.',
+          'Analyzed sales performance to provide insights for business decisions.',
           'Developed reports and dashboards in Microsoft Excel and Power Query, and automated data processing with Python (Pandas).',
         ],
       },
     ],
   },
   {
-    company: 'NextWave Technologies',
+    company: 'NexWave Technologies',
     roles: [
       {
         title: 'Drive Test Engineer',
@@ -192,7 +208,7 @@ export const experience: Employer[] = [
     roles: [
       {
         title: 'FTTH Intern',
-        period: 'Aug 2016 – Sep 2016',
+        period: 'Aug 2015 – Sep 2015',
         points: [
           'Assisted with fiber-optic network installation, infrastructure inspection and basic FTTH maintenance.',
           'Supported network quality monitoring and learned connectivity troubleshooting and fault handling.',
@@ -204,6 +220,7 @@ export const experience: Employer[] = [
 ];
 
 export const galleryTitles: Record<GroupId, string> = {
+  sales: 'Staff Cluster Sales Executive',
   rural: 'Staff Rural Distribution IM3',
   prepaid: 'Staff Prepaid Operations & Budget Management 3ID',
   trade: 'Staff Trade Marketing 3ID',
@@ -214,6 +231,10 @@ export const galleryTitles: Record<GroupId, string> = {
 
 /** Alt text keyed by normalized filename (see normalizeName). */
 export const galleryAlt: Record<string, string> = {
+  'sales 1': 'Over a hundred sales staff in black polo shirts, some holding award plaques, at the Execute to Elevate event in a hotel ballroom',
+  'sales 2': 'Sales team in yellow and pink 5G jerseys sharing a meal at a long table in a mall food court',
+  'sales 3': 'Sales team in 5G jerseys with costumed characters in front of an IM3, 3 and Indosat 5G Jogja booth',
+  'sales 4': 'Nine people at night in a roadside outlet under a tin roof, with 3 Indonesia data-package banners behind them',
   'region team': 'Central Java regional team of sixteen in matching white jerseys on an office rooftop',
   'rural region': 'Seven people at a field coordination meeting in a café, laptops open on small tables',
   'porto prepaid region 1':

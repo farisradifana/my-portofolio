@@ -98,6 +98,18 @@ export const experienceId: Employer[] = [
     company: 'PT Indosat Tbk',
     roles: [
       {
+        title: 'Staff Cluster Sales Executive',
+        period: 'Feb 2026 – Jun 2026',
+        gallery: 'sales',
+        points: [
+          'Mengelola kinerja penjualan dan distribusi produk 3 Indonesia di cluster yang ditugaskan.',
+          'Memantau produktivitas outlet, pencapaian penjualan, ketersediaan stok dan distribusi produk.',
+          'Berkoordinasi dengan distributor, tim sales dan outlet untuk mencapai target dan cakupan pasar.',
+          'Menjalankan dan memantau program penjualan, promosi dan aktivitas trade untuk meningkatkan penetrasi produk dan pendapatan.',
+          'Menganalisis kinerja cluster dan menemukan peluang untuk meningkatkan produktivitas penjualan dan efektivitas distribusi.',
+        ],
+      },
+      {
         title: 'Staff Rural Distribution IM3',
         period: 'Des 2024 – Jan 2026',
         gallery: 'rural',
@@ -114,11 +126,14 @@ export const experienceId: Employer[] = [
         points: [
           'Merancang dan mengelola program trade dari awal hingga akhir, mulai dari konsep dan proposal sampai eksekusi.',
           'Mengelola pemantauan kinerja dan proses pembayaran, menganalisis produktivitas outlet, kontribusi pendapatan, anggaran dan rasio biaya terhadap pendapatan dengan tools analitik dan otomasi.',
+          'Mengelola anggaran program, biaya dan rasio biaya terhadap pendapatan agar pengeluaran tetap efisien.',
+          'Menyusun analisis kinerja dan rekomendasi untuk perbaikan penjualan dan distribusi.',
+          'Menggunakan PostgreSQL, Power BI, Power Query, Python dan KNIME untuk pengolahan data, pemantauan, pelaporan dan otomasi.',
         ],
       },
       {
         title: 'Staff Prepaid Operations & Budget Management 3ID',
-        period: 'Apr 2024 – Mei 2024',
+        period: 'Jan 2024 – Mei 2024',
         gallery: 'prepaid',
         points: [
           'Memantau anggaran operasional regional senilai Rp 2 miliar per tahun dan menganalisis penggunaan anggaran, kinerja penjualan dan pencapaian KPI.',
@@ -148,13 +163,14 @@ export const experienceId: Employer[] = [
         points: [
           'Memantau kinerja penjualan, distribusi dan operasional harian, mingguan dan bulanan.',
           'Mengumpulkan, membersihkan, mengolah dan memvalidasi data untuk laporan MIS dan pemantauan KPI.',
+          'Menganalisis kinerja penjualan untuk memberikan insight bagi pengambilan keputusan bisnis.',
           'Membuat laporan dan dashboard di Microsoft Excel dan Power Query, serta mengotomatisasi pengolahan data dengan Python (Pandas).',
         ],
       },
     ],
   },
   {
-    company: 'NextWave Technologies',
+    company: 'NexWave Technologies',
     roles: [
       {
         title: 'Drive Test Engineer',
@@ -172,7 +188,7 @@ export const experienceId: Employer[] = [
     roles: [
       {
         title: 'FTTH Intern',
-        period: 'Agu 2016 – Sep 2016',
+        period: 'Agu 2015 – Sep 2015',
         points: [
           'Membantu instalasi jaringan fiber optik, inspeksi infrastruktur dan pemeliharaan dasar FTTH.',
           'Mendukung pemantauan kualitas jaringan serta mempelajari troubleshooting konektivitas dan penanganan gangguan.',
