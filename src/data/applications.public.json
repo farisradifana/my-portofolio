@@ -15,6 +15,20 @@
   },
   {
     "id": "app-0002",
+    "applied_at": "2026-11-05",
+    "company": "AWRI",
+    "role": "Data Analyst",
+    "platform": "jobstreet",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-11-05",
+    "notes": ""
+  },
+  {
+    "id": "app-0003",
     "applied_at": "2026-11-08",
     "company": "PT. SPS",
     "role": "Sales Analyst",
@@ -28,7 +42,7 @@
     "notes": ""
   },
   {
-    "id": "app-0003",
+    "id": "app-0004",
     "applied_at": "2026-11-16",
     "company": "ABG",
     "role": "Data Engineer",
@@ -42,7 +56,7 @@
     "notes": ""
   },
   {
-    "id": "app-0004",
+    "id": "app-0005",
     "applied_at": "2026-11-16",
     "company": "PT. EIU",
     "role": "Power BI Analyst",
@@ -56,7 +70,7 @@
     "notes": ""
   },
   {
-    "id": "app-0005",
+    "id": "app-0006",
     "applied_at": "2026-11-16",
     "company": "ID",
     "role": "AI ENGINEER",
@@ -70,7 +84,7 @@
     "notes": ""
   },
   {
-    "id": "app-0006",
+    "id": "app-0007",
     "applied_at": "2026-11-16",
     "company": "PT. SGT",
     "role": "Data Analyst - Jakarta Utara",
@@ -84,7 +98,7 @@
     "notes": ""
   },
   {
-    "id": "app-0007",
+    "id": "app-0008",
     "applied_at": "2026-11-16",
     "company": "SR",
     "role": "Data Analyst Associate - Group Service",
@@ -98,7 +112,7 @@
     "notes": ""
   },
   {
-    "id": "app-0008",
+    "id": "app-0009",
     "applied_at": "2026-11-16",
     "company": "BPRSAMI",
     "role": "Core Banking & Data Analyst",
@@ -112,7 +126,7 @@
     "notes": ""
   },
   {
-    "id": "app-0009",
+    "id": "app-0010",
     "applied_at": "2026-11-16",
     "company": "JJ",
     "role": "Assistant to COO",
@@ -126,7 +140,7 @@
     "notes": ""
   },
   {
-    "id": "app-0010",
+    "id": "app-0011",
     "applied_at": "2026-11-16",
     "company": "PT. II",
     "role": "Data Quality Assurance",
@@ -140,7 +154,7 @@
     "notes": ""
   },
   {
-    "id": "app-0011",
+    "id": "app-0012",
     "applied_at": "2026-11-16",
     "company": "SE",
     "role": "Associate Data Engineer",
@@ -154,7 +168,7 @@
     "notes": ""
   },
   {
-    "id": "app-0012",
+    "id": "app-0013",
     "applied_at": "2026-11-16",
     "company": "SI",
     "role": "AI / LLM Engineer",
@@ -168,7 +182,7 @@
     "notes": ""
   },
   {
-    "id": "app-0013",
+    "id": "app-0014",
     "applied_at": "2026-11-16",
     "company": "DN",
     "role": "Business Intelligence Senior Associate",
@@ -182,7 +196,7 @@
     "notes": ""
   },
   {
-    "id": "app-0014",
+    "id": "app-0015",
     "applied_at": "2026-11-16",
     "company": "PT. SGT",
     "role": "Data Engineer - Can Join Immediately",
@@ -196,7 +210,7 @@
     "notes": ""
   },
   {
-    "id": "app-0015",
+    "id": "app-0016",
     "applied_at": "2026-11-16",
     "company": "MC",
     "role": "Revenue Analyst",
@@ -210,7 +224,7 @@
     "notes": ""
   },
   {
-    "id": "app-0016",
+    "id": "app-0017",
     "applied_at": "2026-11-16",
     "company": "BL",
     "role": "Jr. Data Engineer",
@@ -224,7 +238,7 @@
     "notes": ""
   },
   {
-    "id": "app-0017",
+    "id": "app-0018",
     "applied_at": "2026-11-16",
     "company": "MN",
     "role": "Strategic Analyst",
@@ -238,7 +252,7 @@
     "notes": ""
   },
   {
-    "id": "app-0018",
+    "id": "app-0019",
     "applied_at": "2026-11-16",
     "company": "PT. PT",
     "role": "Fullstack AI Engineer",
@@ -252,7 +266,7 @@
     "notes": ""
   },
   {
-    "id": "app-0019",
+    "id": "app-0020",
     "applied_at": "2026-11-16",
     "company": "PT. ADI",
     "role": "AI Engineer (6 Month Project Based)",
@@ -266,7 +280,7 @@
     "notes": ""
   },
   {
-    "id": "app-0020",
+    "id": "app-0021",
     "applied_at": "2026-11-16",
     "company": "SR",
     "role": "Demand & Supply Planning Associate",
@@ -280,7 +294,7 @@
     "notes": ""
   },
   {
-    "id": "app-0021",
+    "id": "app-0022",
     "applied_at": "2026-11-16",
     "company": "PAN",
     "role": "Data Analyst",
@@ -294,7 +308,7 @@
     "notes": ""
   },
   {
-    "id": "app-0022",
+    "id": "app-0023",
     "applied_at": "2026-11-16",
     "company": "KN",
     "role": "Data Engineer Specialist",
@@ -308,7 +322,7 @@
     "notes": ""
   },
   {
-    "id": "app-0023",
+    "id": "app-0024",
     "applied_at": "2026-11-16",
     "company": "PT. TBP",
     "role": "Data Engineer",
@@ -322,7 +336,7 @@
     "notes": ""
   },
   {
-    "id": "app-0024",
+    "id": "app-0025",
     "applied_at": "2026-11-16",
     "company": "NSG",
     "role": "Data Analyst",
@@ -336,7 +350,7 @@
     "notes": ""
   },
   {
-    "id": "app-0025",
+    "id": "app-0026",
     "applied_at": "2026-11-16",
     "company": "PT. LI",
     "role": "Data Scientist",
@@ -350,7 +364,7 @@
     "notes": ""
   },
   {
-    "id": "app-0026",
+    "id": "app-0027",
     "applied_at": "2026-11-16",
     "company": "RA",
     "role": "Data Analyst (Operations)",
@@ -364,7 +378,7 @@
     "notes": ""
   },
   {
-    "id": "app-0027",
+    "id": "app-0028",
     "applied_at": "2026-11-16",
     "company": "AGS",
     "role": "AI / ML Engineer",
@@ -378,7 +392,7 @@
     "notes": ""
   },
   {
-    "id": "app-0028",
+    "id": "app-0029",
     "applied_at": "2026-11-16",
     "company": "HO",
     "role": "IT Business Analyst / Transformation PM",
@@ -392,7 +406,7 @@
     "notes": ""
   },
   {
-    "id": "app-0029",
+    "id": "app-0030",
     "applied_at": "2026-11-16",
     "company": "YVG",
     "role": "Operations Analyst (Data & Automation)",
@@ -406,7 +420,7 @@
     "notes": ""
   },
   {
-    "id": "app-0030",
+    "id": "app-0031",
     "applied_at": "2026-11-16",
     "company": "AR",
     "role": "Risk Analytics Sr Analyst",
@@ -420,7 +434,7 @@
     "notes": ""
   },
   {
-    "id": "app-0031",
+    "id": "app-0032",
     "applied_at": "2026-11-16",
     "company": "ME",
     "role": "Analyst, IT Application",
@@ -434,7 +448,7 @@
     "notes": ""
   },
   {
-    "id": "app-0032",
+    "id": "app-0033",
     "applied_at": "2026-11-16",
     "company": "PT. NCK",
     "role": "AI Engineer",
@@ -448,7 +462,7 @@
     "notes": ""
   },
   {
-    "id": "app-0033",
+    "id": "app-0034",
     "applied_at": "2026-11-16",
     "company": "PT. PSM",
     "role": "Data Analyst",
@@ -462,7 +476,7 @@
     "notes": ""
   },
   {
-    "id": "app-0034",
+    "id": "app-0035",
     "applied_at": "2026-11-16",
     "company": "GPMSD",
     "role": "Data Analyst",
@@ -476,7 +490,7 @@
     "notes": ""
   },
   {
-    "id": "app-0035",
+    "id": "app-0036",
     "applied_at": "2026-11-16",
     "company": "AGS 2",
     "role": "Data Analyst",
@@ -490,7 +504,7 @@
     "notes": ""
   },
   {
-    "id": "app-0036",
+    "id": "app-0037",
     "applied_at": "2026-11-16",
     "company": "PT. SGT",
     "role": "Data Analyst",
@@ -504,7 +518,7 @@
     "notes": ""
   },
   {
-    "id": "app-0037",
+    "id": "app-0038",
     "applied_at": "2026-11-16",
     "company": "NSG",
     "role": "Data Analyst",
@@ -518,7 +532,7 @@
     "notes": ""
   },
   {
-    "id": "app-0038",
+    "id": "app-0039",
     "applied_at": "2026-11-16",
     "company": "SE",
     "role": "Data Analyst",
@@ -532,7 +546,7 @@
     "notes": ""
   },
   {
-    "id": "app-0039",
+    "id": "app-0040",
     "applied_at": "2026-11-16",
     "company": "BG",
     "role": "Data Engineer",
@@ -546,7 +560,7 @@
     "notes": ""
   },
   {
-    "id": "app-0040",
+    "id": "app-0041",
     "applied_at": "2026-11-16",
     "company": "PT. NIT",
     "role": "Data Analyst",
@@ -560,7 +574,7 @@
     "notes": ""
   },
   {
-    "id": "app-0041",
+    "id": "app-0042",
     "applied_at": "2026-11-16",
     "company": "DGW",
     "role": "Data Analyst Staff",
@@ -574,7 +588,7 @@
     "notes": ""
   },
   {
-    "id": "app-0042",
+    "id": "app-0043",
     "applied_at": "2026-11-16",
     "company": "MI",
     "role": "AI Engineer",
@@ -588,7 +602,7 @@
     "notes": ""
   },
   {
-    "id": "app-0043",
+    "id": "app-0044",
     "applied_at": "2026-11-16",
     "company": "PT. ENG",
     "role": "AI Engineer",
@@ -602,7 +616,7 @@
     "notes": ""
   },
   {
-    "id": "app-0044",
+    "id": "app-0045",
     "applied_at": "2026-11-16",
     "company": "PT. ME",
     "role": "Data Engineer",
@@ -616,7 +630,7 @@
     "notes": ""
   },
   {
-    "id": "app-0045",
+    "id": "app-0046",
     "applied_at": "2026-11-16",
     "company": "NSG",
     "role": "Business Data Analyst (Furniture - Ekspor)",
@@ -630,7 +644,7 @@
     "notes": ""
   },
   {
-    "id": "app-0046",
+    "id": "app-0047",
     "applied_at": "2026-11-16",
     "company": "YDI",
     "role": "AI Engineer & Automation Architect",
@@ -644,7 +658,7 @@
     "notes": ""
   },
   {
-    "id": "app-0047",
+    "id": "app-0048",
     "applied_at": "2026-11-16",
     "company": "NSG",
     "role": "Data Analyst",
@@ -658,7 +672,7 @@
     "notes": ""
   },
   {
-    "id": "app-0048",
+    "id": "app-0049",
     "applied_at": "2026-11-16",
     "company": "ST",
     "role": "Sales Analyst (Modern Trade)",
@@ -672,7 +686,7 @@
     "notes": ""
   },
   {
-    "id": "app-0049",
+    "id": "app-0050",
     "applied_at": "2026-11-16",
     "company": "PT. MTD",
     "role": "Data Engineer",
@@ -686,7 +700,7 @@
     "notes": ""
   },
   {
-    "id": "app-0050",
+    "id": "app-0051",
     "applied_at": "2026-11-16",
     "company": "PE",
     "role": "IE - Data Analyst",
@@ -700,7 +714,7 @@
     "notes": ""
   },
   {
-    "id": "app-0051",
+    "id": "app-0052",
     "applied_at": "2026-11-16",
     "company": "KR",
     "role": "Data Analyst",
@@ -714,7 +728,7 @@
     "notes": ""
   },
   {
-    "id": "app-0052",
+    "id": "app-0053",
     "applied_at": "2026-11-16",
     "company": "PT. HWP",
     "role": "Data Analysis Management",
@@ -728,7 +742,7 @@
     "notes": ""
   },
   {
-    "id": "app-0053",
+    "id": "app-0054",
     "applied_at": "2026-11-16",
     "company": "GKM",
     "role": "Data Analyst",
@@ -742,7 +756,7 @@
     "notes": ""
   },
   {
-    "id": "app-0054",
+    "id": "app-0055",
     "applied_at": "2026-11-16",
     "company": "SC",
     "role": "Associate Analyst",
@@ -756,7 +770,7 @@
     "notes": ""
   },
   {
-    "id": "app-0055",
+    "id": "app-0056",
     "applied_at": "2026-11-16",
     "company": "3CPDPDSV",
     "role": "Financial Data Analyst & Automation Specialist",
@@ -770,7 +784,7 @@
     "notes": ""
   },
   {
-    "id": "app-0056",
+    "id": "app-0057",
     "applied_at": "2026-11-16",
     "company": "TIPTBI",
     "role": "Business Intelligence Analyst",
@@ -784,7 +798,7 @@
     "notes": ""
   },
   {
-    "id": "app-0057",
+    "id": "app-0058",
     "applied_at": "2026-11-16",
     "company": "TA",
     "role": "Business Intelligence",
@@ -798,7 +812,7 @@
     "notes": ""
   },
   {
-    "id": "app-0058",
+    "id": "app-0059",
     "applied_at": "2026-11-16",
     "company": "BL",
     "role": "Associate Data Analyst",
@@ -812,7 +826,7 @@
     "notes": ""
   },
   {
-    "id": "app-0059",
+    "id": "app-0060",
     "applied_at": "2026-11-16",
     "company": "PT. MSP",
     "role": "Full Stack AI Engineer",
@@ -826,7 +840,7 @@
     "notes": ""
   },
   {
-    "id": "app-0060",
+    "id": "app-0061",
     "applied_at": "2026-11-16",
     "company": "MT",
     "role": "Data Engineer",
@@ -840,7 +854,7 @@
     "notes": ""
   },
   {
-    "id": "app-0061",
+    "id": "app-0062",
     "applied_at": "2026-11-17",
     "company": "PT. ASOP",
     "role": "Data Analyst",
@@ -854,7 +868,7 @@
     "notes": ""
   },
   {
-    "id": "app-0062",
+    "id": "app-0063",
     "applied_at": "2026-11-19",
     "company": "GTL",
     "role": "Regional Support Specialist (US Shift / Night Shift) – Data & Modelling",
@@ -868,7 +882,7 @@
     "notes": ""
   },
   {
-    "id": "app-0063",
+    "id": "app-0064",
     "applied_at": "2026-11-19",
     "company": "BJC",
     "role": "Vacancy 372-2611-1-3YOE-CPUB (title not stated)",
@@ -882,7 +896,7 @@
     "notes": ""
   },
   {
-    "id": "app-0064",
+    "id": "app-0065",
     "applied_at": "2026-11-19",
     "company": "PT. IBMTA",
     "role": "data analyst",
@@ -896,7 +910,7 @@
     "notes": ""
   },
   {
-    "id": "app-0065",
+    "id": "app-0066",
     "applied_at": "2026-11-19",
     "company": "PT. IOH",
     "role": "Fiber Base Management - Sumatra Officer",
@@ -910,7 +924,7 @@
     "notes": ""
   },
   {
-    "id": "app-0066",
+    "id": "app-0067",
     "applied_at": "2026-11-19",
     "company": "PA",
     "role": "AI Training & Data Annotation Contributors – Global Talent Network",
@@ -924,7 +938,7 @@
     "notes": ""
   },
   {
-    "id": "app-0067",
+    "id": "app-0068",
     "applied_at": "2026-11-19",
     "company": "B*",
     "role": "Data Analytics (RQ116588)",
@@ -938,7 +952,7 @@
     "notes": ""
   },
   {
-    "id": "app-0068",
+    "id": "app-0069",
     "applied_at": "2026-11-19",
     "company": "PT. IJDFSM",
     "role": "STAFF DATA ANALYST-CH",
@@ -952,7 +966,7 @@
     "notes": ""
   },
   {
-    "id": "app-0069",
+    "id": "app-0070",
     "applied_at": "2026-11-19",
     "company": "PT. LBB",
     "role": "Junior Data Engineer",
@@ -966,7 +980,7 @@
     "notes": ""
   },
   {
-    "id": "app-0070",
+    "id": "app-0071",
     "applied_at": "2026-11-19",
     "company": "BPM",
     "role": "Data Analyst",
@@ -980,7 +994,7 @@
     "notes": ""
   },
   {
-    "id": "app-0071",
+    "id": "app-0072",
     "applied_at": "2026-11-19",
     "company": "CI",
     "role": "Junior Analyst - Metals Research",
@@ -994,7 +1008,7 @@
     "notes": ""
   },
   {
-    "id": "app-0072",
+    "id": "app-0073",
     "applied_at": "2026-11-19",
     "company": "PT. GJE",
     "role": "Service Operations (Data Analyst)",
@@ -1008,7 +1022,7 @@
     "notes": ""
   },
   {
-    "id": "app-0073",
+    "id": "app-0074",
     "applied_at": "2026-11-19",
     "company": "PT. TPCI",
     "role": "Business Intelligence Analyst",
@@ -1022,7 +1036,7 @@
     "notes": ""
   },
   {
-    "id": "app-0074",
+    "id": "app-0075",
     "applied_at": "2026-11-19",
     "company": "PT. MBU",
     "role": "Sales Data & Planning Officer - Layer Commercial",
@@ -1036,7 +1050,7 @@
     "notes": ""
   },
   {
-    "id": "app-0075",
+    "id": "app-0076",
     "applied_at": "2026-11-19",
     "company": "OIM",
     "role": "Data Business Analyst (Banking)",
@@ -1050,7 +1064,7 @@
     "notes": ""
   },
   {
-    "id": "app-0076",
+    "id": "app-0077",
     "applied_at": "2026-11-19",
     "company": "XXCI",
     "role": "Area Growth Mgmt - East Java",
@@ -1064,7 +1078,7 @@
     "notes": ""
   },
   {
-    "id": "app-0077",
+    "id": "app-0078",
     "applied_at": "2026-11-19",
     "company": "7N",
     "role": "Data Scientist - Remote Malaysia (m/f/d) - Sydney Team",
@@ -1078,7 +1092,7 @@
     "notes": ""
   },
   {
-    "id": "app-0078",
+    "id": "app-0079",
     "applied_at": "2026-11-19",
     "company": "MGM",
     "role": "Data Analyst",
@@ -1092,7 +1106,7 @@
     "notes": ""
   },
   {
-    "id": "app-0079",
+    "id": "app-0080",
     "applied_at": "2026-11-19",
     "company": "PT. GBM",
     "role": "Data Analyst & Sales Support Staff",
@@ -1106,7 +1120,7 @@
     "notes": ""
   },
   {
-    "id": "app-0080",
+    "id": "app-0081",
     "applied_at": "2026-11-19",
     "company": "SP",
     "role": "Sales & Data Analyst",
@@ -1120,7 +1134,7 @@
     "notes": ""
   },
   {
-    "id": "app-0081",
+    "id": "app-0082",
     "applied_at": "2026-11-19",
     "company": "PT. IOH",
     "role": "ODU Acquisition & Base Management Officer",
@@ -1134,7 +1148,7 @@
     "notes": ""
   },
   {
-    "id": "app-0082",
+    "id": "app-0083",
     "applied_at": "2026-11-19",
     "company": "FT",
     "role": "Finance Data Analyst (Mandarin Speaker)",
@@ -1148,7 +1162,7 @@
     "notes": ""
   },
   {
-    "id": "app-0083",
+    "id": "app-0084",
     "applied_at": "2026-11-19",
     "company": "WMG",
     "role": "Data Analyst",
@@ -1162,7 +1176,7 @@
     "notes": ""
   },
   {
-    "id": "app-0084",
+    "id": "app-0085",
     "applied_at": "2026-11-19",
     "company": "XXCI",
     "role": "Marketing Intelligence - Southern Sumatra (Palembang)",
@@ -1176,7 +1190,7 @@
     "notes": ""
   },
   {
-    "id": "app-0085",
+    "id": "app-0086",
     "applied_at": "2026-11-19",
     "company": "SLA",
     "role": "Telco solution architect",
@@ -1190,7 +1204,7 @@
     "notes": ""
   },
   {
-    "id": "app-0086",
+    "id": "app-0087",
     "applied_at": "2026-11-19",
     "company": "PT. SSI",
     "role": "Data Analyst Supervisor",
@@ -1204,7 +1218,7 @@
     "notes": ""
   },
   {
-    "id": "app-0087",
+    "id": "app-0088",
     "applied_at": "2026-11-19",
     "company": "XXCI",
     "role": "Big Data Insight & AI LLM Specialist",
@@ -1218,7 +1232,7 @@
     "notes": ""
   },
   {
-    "id": "app-0088",
+    "id": "app-0089",
     "applied_at": "2026-11-19",
     "company": "PT. IOH",
     "role": "ODU & IDU Sales Planning Officer",
@@ -1232,7 +1246,7 @@
     "notes": ""
   },
   {
-    "id": "app-0089",
+    "id": "app-0090",
     "applied_at": "2026-11-20",
     "company": "PT. JESCG",
     "role": "Data Analyst",
@@ -1246,7 +1260,7 @@
     "notes": ""
   },
   {
-    "id": "app-0090",
+    "id": "app-0091",
     "applied_at": "2026-11-20",
     "company": "PT. KEI",
     "role": "BI Analyst",
@@ -1260,7 +1274,7 @@
     "notes": ""
   },
   {
-    "id": "app-0091",
+    "id": "app-0092",
     "applied_at": "2026-11-20",
     "company": "PT. IICI",
     "role": "Business Analyst Manager",
@@ -1274,7 +1288,7 @@
     "notes": ""
   },
   {
-    "id": "app-0092",
+    "id": "app-0093",
     "applied_at": "2026-11-20",
     "company": "PT. IMK",
     "role": "Staf Analis Data",
@@ -1288,7 +1302,7 @@
     "notes": ""
   },
   {
-    "id": "app-0093",
+    "id": "app-0094",
     "applied_at": "2026-11-20",
     "company": "PT. PGBS",
     "role": "JUNIOR DATA ANALYST GOLF COURSE MAINTENANCE",
@@ -1302,7 +1316,7 @@
     "notes": ""
   },
   {
-    "id": "app-0094",
+    "id": "app-0095",
     "applied_at": "2026-11-20",
     "company": "JI",
     "role": "Data Analyst Operational Staff (E-commerce)",
@@ -1316,7 +1330,7 @@
     "notes": ""
   },
   {
-    "id": "app-0095",
+    "id": "app-0096",
     "applied_at": "2026-11-21",
     "company": "DKM",
     "role": "Business Analyst – CRM & Customer Experience (CX) Solutions",
@@ -1330,7 +1344,7 @@
     "notes": ""
   },
   {
-    "id": "app-0096",
+    "id": "app-0097",
     "applied_at": "2026-11-22",
     "company": "PT. IBMTA",
     "role": "Governance Analyst",
@@ -1344,7 +1358,7 @@
     "notes": ""
   },
   {
-    "id": "app-0097",
+    "id": "app-0098",
     "applied_at": "2026-11-22",
     "company": "PT. BSI",
     "role": "JID-1008-Data Analyst",
@@ -1358,7 +1372,7 @@
     "notes": ""
   },
   {
-    "id": "app-0098",
+    "id": "app-0099",
     "applied_at": "2026-11-22",
     "company": "CL",
     "role": "Data Analyst, Business Intelligence",
@@ -1372,7 +1386,7 @@
     "notes": ""
   },
   {
-    "id": "app-0099",
+    "id": "app-0100",
     "applied_at": "2026-11-22",
     "company": "PT. IY",
     "role": "Data Analyst",
@@ -1386,7 +1400,7 @@
     "notes": ""
   },
   {
-    "id": "app-0100",
+    "id": "app-0101",
     "applied_at": "2026-11-22",
     "company": "AF",
     "role": "Data Analyst",
@@ -1400,7 +1414,7 @@
     "notes": ""
   },
   {
-    "id": "app-0101",
+    "id": "app-0102",
     "applied_at": "2026-11-22",
     "company": "T*",
     "role": "Business Intelligence Supervisor - Yogyakarta",
@@ -1414,7 +1428,7 @@
     "notes": ""
   },
   {
-    "id": "app-0102",
+    "id": "app-0103",
     "applied_at": "2026-11-22",
     "company": "CC",
     "role": "Business Intelligence ( Mid - Senior)",
@@ -1428,7 +1442,7 @@
     "notes": ""
   },
   {
-    "id": "app-0103",
+    "id": "app-0104",
     "applied_at": "2026-11-22",
     "company": "LN",
     "role": "Data Analyst (Full Time)",
@@ -1442,7 +1456,7 @@
     "notes": ""
   },
   {
-    "id": "app-0104",
+    "id": "app-0105",
     "applied_at": "2026-11-22",
     "company": "FC",
     "role": "Application Support Analyst",
@@ -1456,7 +1470,7 @@
     "notes": ""
   },
   {
-    "id": "app-0105",
+    "id": "app-0106",
     "applied_at": "2026-11-22",
     "company": "NS",
     "role": "Data Operations Analyst (3 Months Contract)",
@@ -1470,7 +1484,7 @@
     "notes": ""
   },
   {
-    "id": "app-0106",
+    "id": "app-0107",
     "applied_at": "2026-11-22",
     "company": "VM",
     "role": "Data Analyst",
@@ -1484,7 +1498,7 @@
     "notes": ""
   },
   {
-    "id": "app-0107",
+    "id": "app-0108",
     "applied_at": "2026-11-22",
     "company": "PA",
     "role": "Data Support Spv - FMCG",
@@ -1498,7 +1512,7 @@
     "notes": ""
   },
   {
-    "id": "app-0108",
+    "id": "app-0109",
     "applied_at": "2026-11-22",
     "company": "PT. SBI",
     "role": "Retail Market Analyst Officer",
@@ -1512,7 +1526,7 @@
     "notes": ""
   },
   {
-    "id": "app-0109",
+    "id": "app-0110",
     "applied_at": "2026-11-22",
     "company": "CI",
     "role": "Junior Analyst (Metals Market Analyst)",
@@ -1526,7 +1540,7 @@
     "notes": ""
   },
   {
-    "id": "app-0110",
+    "id": "app-0111",
     "applied_at": "2026-11-22",
     "company": "CI",
     "role": "Junior Analyst (Metals Market Analyst)",
@@ -1540,7 +1554,7 @@
     "notes": ""
   },
   {
-    "id": "app-0111",
+    "id": "app-0112",
     "applied_at": "2026-11-22",
     "company": "PT. GLI",
     "role": "Data Analyst & AI Engineer Backend Developer Information System Software Web IT",
@@ -1554,7 +1568,7 @@
     "notes": ""
   },
   {
-    "id": "app-0112",
+    "id": "app-0113",
     "applied_at": "2026-11-22",
     "company": "PT. BAM",
     "role": "Retail Business Data Analyst",
@@ -1568,7 +1582,7 @@
     "notes": ""
   },
   {
-    "id": "app-0113",
+    "id": "app-0114",
     "applied_at": "2026-11-22",
     "company": "MC 2",
     "role": "Junior AI / Agentic Systems Developer",
@@ -1582,7 +1596,7 @@
     "notes": ""
   },
   {
-    "id": "app-0114",
+    "id": "app-0115",
     "applied_at": "2026-11-22",
     "company": "HTTM",
     "role": "Business Intelligence",
@@ -1596,7 +1610,7 @@
     "notes": ""
   },
   {
-    "id": "app-0115",
+    "id": "app-0116",
     "applied_at": "2026-11-22",
     "company": "BA",
     "role": "Business Intelligence Analyst",
@@ -1610,7 +1624,7 @@
     "notes": ""
   },
   {
-    "id": "app-0116",
+    "id": "app-0117",
     "applied_at": "2026-11-22",
     "company": "XI",
     "role": "Service Data Analyst",
@@ -1624,7 +1638,7 @@
     "notes": ""
   },
   {
-    "id": "app-0117",
+    "id": "app-0118",
     "applied_at": "2026-11-22",
     "company": "PM",
     "role": "Data Analyst (REMOTE JOB NIGHT TIME)",
@@ -1638,7 +1652,7 @@
     "notes": ""
   },
   {
-    "id": "app-0118",
+    "id": "app-0119",
     "applied_at": "2026-11-22",
     "company": "PT. GJE",
     "role": "Network Development Staff (Data Analyst)",
@@ -1652,7 +1666,7 @@
     "notes": ""
   },
   {
-    "id": "app-0119",
+    "id": "app-0120",
     "applied_at": "2026-11-22",
     "company": "PT. SCSI",
     "role": "Sales Support (Surabaya)",
@@ -1666,7 +1680,7 @@
     "notes": ""
   },
   {
-    "id": "app-0120",
+    "id": "app-0121",
     "applied_at": "2026-11-22",
     "company": "PT. DEMU",
     "role": "Data Analyst - Technology Sector",
@@ -1680,7 +1694,7 @@
     "notes": ""
   },
   {
-    "id": "app-0121",
+    "id": "app-0122",
     "applied_at": "2026-11-22",
     "company": "PT. GPPJ",
     "role": "Infrastructure & Database Engineer",
@@ -1694,7 +1708,7 @@
     "notes": ""
   },
   {
-    "id": "app-0122",
+    "id": "app-0123",
     "applied_at": "2026-11-22",
     "company": "SB",
     "role": "Sales Business Analyst",
@@ -1708,7 +1722,7 @@
     "notes": ""
   },
   {
-    "id": "app-0123",
+    "id": "app-0124",
     "applied_at": "2026-11-22",
     "company": "ES",
     "role": "Business Intelligence Analyst",
@@ -1722,7 +1736,7 @@
     "notes": ""
   },
   {
-    "id": "app-0124",
+    "id": "app-0125",
     "applied_at": "2026-11-22",
     "company": "HBI",
     "role": "E-commerce Data Analyst",
@@ -1736,7 +1750,7 @@
     "notes": ""
   },
   {
-    "id": "app-0125",
+    "id": "app-0126",
     "applied_at": "2026-11-22",
     "company": "AR 2",
     "role": "Data Analyst",
@@ -1750,7 +1764,7 @@
     "notes": ""
   },
   {
-    "id": "app-0126",
+    "id": "app-0127",
     "applied_at": "2026-11-22",
     "company": "ND",
     "role": "Data Analyst",
@@ -1764,7 +1778,7 @@
     "notes": ""
   },
   {
-    "id": "app-0127",
+    "id": "app-0128",
     "applied_at": "2026-11-22",
     "company": "BN",
     "role": "Data Analyst (12 months contract)",
@@ -1778,7 +1792,7 @@
     "notes": ""
   },
   {
-    "id": "app-0128",
+    "id": "app-0129",
     "applied_at": "2026-11-22",
     "company": "DK",
     "role": "Engineer",
@@ -1792,7 +1806,7 @@
     "notes": ""
   },
   {
-    "id": "app-0129",
+    "id": "app-0130",
     "applied_at": "2026-11-22",
     "company": "PT. PBP",
     "role": "Data Analyst Specialist",
@@ -1806,7 +1820,7 @@
     "notes": ""
   },
   {
-    "id": "app-0130",
+    "id": "app-0131",
     "applied_at": "2026-11-22",
     "company": "AT",
     "role": "Data Analyst",
@@ -1820,7 +1834,7 @@
     "notes": ""
   },
   {
-    "id": "app-0131",
+    "id": "app-0132",
     "applied_at": "2026-11-22",
     "company": "CA",
     "role": "Data Analyst",
@@ -1834,7 +1848,7 @@
     "notes": ""
   },
   {
-    "id": "app-0132",
+    "id": "app-0133",
     "applied_at": "2026-11-22",
     "company": "PT. OMG",
     "role": "Data Analyst",
@@ -1848,7 +1862,7 @@
     "notes": ""
   },
   {
-    "id": "app-0133",
+    "id": "app-0134",
     "applied_at": "2026-11-22",
     "company": "CB",
     "role": "Data Analyst",
@@ -1862,7 +1876,7 @@
     "notes": ""
   },
   {
-    "id": "app-0134",
+    "id": "app-0135",
     "applied_at": "2026-11-22",
     "company": "PZ",
     "role": "Data Analyst",
@@ -1876,7 +1890,7 @@
     "notes": ""
   },
   {
-    "id": "app-0135",
+    "id": "app-0136",
     "applied_at": "2026-11-22",
     "company": "PA",
     "role": "Middle Data Analyst",
@@ -1890,7 +1904,7 @@
     "notes": ""
   },
   {
-    "id": "app-0136",
+    "id": "app-0137",
     "applied_at": "2026-11-22",
     "company": "BN",
     "role": "BN Accelerator Program - Research Data Analyst",
@@ -1899,12 +1913,12 @@
     "work_type": "",
     "seniority": "",
     "source_url": "",
-    "status": "Applied",
-    "last_update": "2026-11-22",
+    "status": "Rejected",
+    "last_update": "2026-12-01",
     "notes": ""
   },
   {
-    "id": "app-0137",
+    "id": "app-0138",
     "applied_at": "2026-11-22",
     "company": "PT. BTS",
     "role": "Data Engineer",
@@ -1918,7 +1932,7 @@
     "notes": ""
   },
   {
-    "id": "app-0138",
+    "id": "app-0139",
     "applied_at": "2026-11-22",
     "company": "NS",
     "role": "Business Intelligence Associate",
@@ -1932,7 +1946,7 @@
     "notes": ""
   },
   {
-    "id": "app-0139",
+    "id": "app-0140",
     "applied_at": "2026-11-23",
     "company": "PT. ATI",
     "role": "Data Scient Analis",
@@ -1946,7 +1960,7 @@
     "notes": ""
   },
   {
-    "id": "app-0140",
+    "id": "app-0141",
     "applied_at": "2026-11-23",
     "company": "MG",
     "role": "Database Administrator - PostgreSQL",
@@ -1960,7 +1974,7 @@
     "notes": ""
   },
   {
-    "id": "app-0141",
+    "id": "app-0142",
     "applied_at": "2026-11-24",
     "company": "SR 2",
     "role": "Data Analyst",
@@ -1974,7 +1988,7 @@
     "notes": ""
   },
   {
-    "id": "app-0142",
+    "id": "app-0143",
     "applied_at": "2026-11-24",
     "company": "RS",
     "role": "Associate Data Analyst",
@@ -1988,7 +2002,7 @@
     "notes": ""
   },
   {
-    "id": "app-0143",
+    "id": "app-0144",
     "applied_at": "2026-11-24",
     "company": "OTS",
     "role": "Program Data Analyst",
@@ -2002,7 +2016,7 @@
     "notes": ""
   },
   {
-    "id": "app-0144",
+    "id": "app-0145",
     "applied_at": "2026-11-24",
     "company": "EA",
     "role": "Analyst, Intelligence Solutions",
@@ -2016,7 +2030,7 @@
     "notes": ""
   },
   {
-    "id": "app-0145",
+    "id": "app-0146",
     "applied_at": "2026-11-24",
     "company": "CL 2",
     "role": "Healthcare Data Analyst",
@@ -2030,7 +2044,7 @@
     "notes": ""
   },
   {
-    "id": "app-0146",
+    "id": "app-0147",
     "applied_at": "2026-11-24",
     "company": "JP",
     "role": "Data Insights Analyst",
@@ -2044,7 +2058,7 @@
     "notes": ""
   },
   {
-    "id": "app-0147",
+    "id": "app-0148",
     "applied_at": "2026-11-25",
     "company": "DY",
     "role": "Analyst",
@@ -2058,7 +2072,7 @@
     "notes": ""
   },
   {
-    "id": "app-0148",
+    "id": "app-0149",
     "applied_at": "2026-11-25",
     "company": "CPI",
     "role": "Head of Sales Admin",
@@ -2072,7 +2086,7 @@
     "notes": ""
   },
   {
-    "id": "app-0149",
+    "id": "app-0150",
     "applied_at": "2026-11-25",
     "company": "CPI",
     "role": "Data Analyst - Supply Chain Management",
@@ -2086,7 +2100,7 @@
     "notes": ""
   },
   {
-    "id": "app-0150",
+    "id": "app-0151",
     "applied_at": "2026-11-25",
     "company": "T*",
     "role": "Business Intelligence Analyst - Yogyakarta",
@@ -2100,7 +2114,7 @@
     "notes": ""
   },
   {
-    "id": "app-0151",
+    "id": "app-0152",
     "applied_at": "2026-11-25",
     "company": "CPI",
     "role": "Overseas Purchase Admin",
@@ -2114,7 +2128,7 @@
     "notes": ""
   },
   {
-    "id": "app-0152",
+    "id": "app-0153",
     "applied_at": "2026-11-25",
     "company": "CPI",
     "role": "Admin Statistik Farm",
@@ -2128,7 +2142,7 @@
     "notes": ""
   },
   {
-    "id": "app-0153",
+    "id": "app-0154",
     "applied_at": "2026-11-26",
     "company": "CPI",
     "role": "AI Engineer",
@@ -2142,7 +2156,7 @@
     "notes": ""
   },
   {
-    "id": "app-0154",
+    "id": "app-0155",
     "applied_at": "2026-11-26",
     "company": "LD",
     "role": "Business Intelligence Analyst",
@@ -2156,7 +2170,7 @@
     "notes": ""
   },
   {
-    "id": "app-0155",
+    "id": "app-0156",
     "applied_at": "2026-11-26",
     "company": "PT. WII",
     "role": "Market Data Analyst",
@@ -2170,7 +2184,7 @@
     "notes": ""
   },
   {
-    "id": "app-0156",
+    "id": "app-0157",
     "applied_at": "2026-11-26",
     "company": "AL",
     "role": "SFE Data Analyst",
@@ -2184,7 +2198,7 @@
     "notes": ""
   },
   {
-    "id": "app-0157",
+    "id": "app-0158",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Data Analyst - Business Intelligence, Marketplace",
@@ -2198,7 +2212,7 @@
     "notes": ""
   },
   {
-    "id": "app-0158",
+    "id": "app-0159",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Business Intelligence Executive - Marketplace",
@@ -2212,7 +2226,7 @@
     "notes": ""
   },
   {
-    "id": "app-0159",
+    "id": "app-0160",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Business Intelligence Assistant Manager - SP 2",
@@ -2226,7 +2240,7 @@
     "notes": ""
   },
   {
-    "id": "app-0160",
+    "id": "app-0161",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Business Intelligence Executive - Business Intelligence, SPX Express",
@@ -2240,7 +2254,7 @@
     "notes": ""
   },
   {
-    "id": "app-0161",
+    "id": "app-0162",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Business Intelligence Executive - Business Intelligence, Quality",
@@ -2254,7 +2268,7 @@
     "notes": ""
   },
   {
-    "id": "app-0162",
+    "id": "app-0163",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Data Analyst - SG Business Intelligence",
@@ -2268,7 +2282,7 @@
     "notes": ""
   },
   {
-    "id": "app-0163",
+    "id": "app-0164",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Data Analyst, Fulfilled Business (SP 2)",
@@ -2282,7 +2296,7 @@
     "notes": ""
   },
   {
-    "id": "app-0164",
+    "id": "app-0165",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Data Analyst (SP 2)",
@@ -2296,7 +2310,7 @@
     "notes": ""
   },
   {
-    "id": "app-0165",
+    "id": "app-0166",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Data Analyst - Business Intelligence, Marketplace",
@@ -2310,7 +2324,7 @@
     "notes": ""
   },
   {
-    "id": "app-0166",
+    "id": "app-0167",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Business Intelligence Executive - Business Intelligence, SPX Express",
@@ -2324,7 +2338,7 @@
     "notes": ""
   },
   {
-    "id": "app-0167",
+    "id": "app-0168",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Business Intelligence Analyst SBS Performance - Business Intelligence & Planning, SP 2",
@@ -2338,7 +2352,7 @@
     "notes": ""
   },
   {
-    "id": "app-0168",
+    "id": "app-0169",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Data Analyst, Scommerce",
@@ -2352,7 +2366,7 @@
     "notes": ""
   },
   {
-    "id": "app-0169",
+    "id": "app-0170",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Data Analyst (SPX Express)",
@@ -2366,7 +2380,7 @@
     "notes": ""
   },
   {
-    "id": "app-0170",
+    "id": "app-0171",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Data Analyst, Business Intelligence - SPX Express",
@@ -2380,7 +2394,7 @@
     "notes": ""
   },
   {
-    "id": "app-0171",
+    "id": "app-0172",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Data Analyst, Regional Business Intelligence & Planning",
@@ -2394,7 +2408,7 @@
     "notes": ""
   },
   {
-    "id": "app-0172",
+    "id": "app-0173",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Data Analyst, ShopeeFood",
@@ -2408,7 +2422,7 @@
     "notes": ""
   },
   {
-    "id": "app-0173",
+    "id": "app-0174",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Reporting and Analytics Specialist, Business Intelligence",
@@ -2422,7 +2436,7 @@
     "notes": ""
   },
   {
-    "id": "app-0174",
+    "id": "app-0175",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Regional Business Intelligence (SP 2)",
@@ -2436,7 +2450,7 @@
     "notes": ""
   },
   {
-    "id": "app-0175",
+    "id": "app-0176",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Data Analyst - Fulfillment, Business Intelligence , Scommerce",
@@ -2450,7 +2464,7 @@
     "notes": ""
   },
   {
-    "id": "app-0176",
+    "id": "app-0177",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Data Analyst, Regional Business Intelligence & Planning",
@@ -2464,7 +2478,7 @@
     "notes": ""
   },
   {
-    "id": "app-0177",
+    "id": "app-0178",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Business Performance and Analytics (ShopeeFood)",
@@ -2478,7 +2492,7 @@
     "notes": ""
   },
   {
-    "id": "app-0178",
+    "id": "app-0179",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Data Analyst, Business Intelligence",
@@ -2492,7 +2506,7 @@
     "notes": ""
   },
   {
-    "id": "app-0179",
+    "id": "app-0180",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Data Intelligence (SPX Express)",
@@ -2506,7 +2520,7 @@
     "notes": ""
   },
   {
-    "id": "app-0180",
+    "id": "app-0181",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Business Intelligence Developer",
@@ -2520,7 +2534,7 @@
     "notes": ""
   },
   {
-    "id": "app-0181",
+    "id": "app-0182",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Business Intelligence Analyst",
@@ -2534,7 +2548,7 @@
     "notes": ""
   },
   {
-    "id": "app-0182",
+    "id": "app-0183",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Associate, Data Analytics - ShopeeFood (Demand Planning)",
@@ -2548,7 +2562,7 @@
     "notes": ""
   },
   {
-    "id": "app-0183",
+    "id": "app-0184",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Business Intelligence (SP 2) Fresh Graduate",
@@ -2562,7 +2576,7 @@
     "notes": ""
   },
   {
-    "id": "app-0184",
+    "id": "app-0185",
     "applied_at": "2026-11-27",
     "company": "SP 2",
     "role": "Senior Business Intelligence Analyst - Business Intelligence & Planning, SP 2",
@@ -2576,7 +2590,7 @@
     "notes": ""
   },
   {
-    "id": "app-0185",
+    "id": "app-0186",
     "applied_at": "2026-11-27",
     "company": "TT",
     "role": "TT Shop - Business Intelligence, Seller Management (E-commerce) - Thailand",
@@ -2590,7 +2604,7 @@
     "notes": ""
   },
   {
-    "id": "app-0186",
+    "id": "app-0187",
     "applied_at": "2026-11-28",
     "company": "PT. GDNBG",
     "role": "Sales Business Analyst",
@@ -2604,7 +2618,7 @@
     "notes": ""
   },
   {
-    "id": "app-0187",
+    "id": "app-0188",
     "applied_at": "2026-11-29",
     "company": "RD",
     "role": "Data Analyst",
@@ -2618,7 +2632,7 @@
     "notes": ""
   },
   {
-    "id": "app-0188",
+    "id": "app-0189",
     "applied_at": "2026-11-29",
     "company": "ZG",
     "role": "MY - CS - Data Analyst",
@@ -2632,7 +2646,7 @@
     "notes": ""
   },
   {
-    "id": "app-0189",
+    "id": "app-0190",
     "applied_at": "2026-11-29",
     "company": "TI",
     "role": "Data Analyst",
@@ -2646,7 +2660,7 @@
     "notes": ""
   },
   {
-    "id": "app-0190",
+    "id": "app-0191",
     "applied_at": "2026-11-29",
     "company": "SE 2",
     "role": "Operation Data Analyst",
@@ -2660,7 +2674,7 @@
     "notes": ""
   },
   {
-    "id": "app-0191",
+    "id": "app-0192",
     "applied_at": "2026-11-29",
     "company": "TT 2",
     "role": "Business Intelligence Analyst (SQL/ Power BI)",
@@ -2674,7 +2688,7 @@
     "notes": ""
   },
   {
-    "id": "app-0192",
+    "id": "app-0193",
     "applied_at": "2026-11-29",
     "company": "MS",
     "role": "Data Analyst",
@@ -2688,7 +2702,7 @@
     "notes": ""
   },
   {
-    "id": "app-0193",
+    "id": "app-0194",
     "applied_at": "2026-11-29",
     "company": "SP",
     "role": "Sales & Data Analyst",
@@ -2702,7 +2716,7 @@
     "notes": ""
   },
   {
-    "id": "app-0194",
+    "id": "app-0195",
     "applied_at": "2026-11-29",
     "company": "VC",
     "role": "Analyst, Data Operations",
@@ -2716,7 +2730,7 @@
     "notes": ""
   },
   {
-    "id": "app-0195",
+    "id": "app-0196",
     "applied_at": "2026-11-29",
     "company": "PASS",
     "role": "Immediate Opening for Data Analyst",
@@ -2730,7 +2744,7 @@
     "notes": ""
   },
   {
-    "id": "app-0196",
+    "id": "app-0197",
     "applied_at": "2026-11-29",
     "company": "FK",
     "role": "Data Analyst",
@@ -2744,7 +2758,7 @@
     "notes": ""
   },
   {
-    "id": "app-0197",
+    "id": "app-0198",
     "applied_at": "2026-11-29",
     "company": "APPBP",
     "role": "Commercial Data Analyst (MNC Pharma)",
@@ -2758,7 +2772,7 @@
     "notes": ""
   },
   {
-    "id": "app-0198",
+    "id": "app-0199",
     "applied_at": "2026-11-29",
     "company": "VC",
     "role": "Analyst, Planning Operations",
@@ -2772,7 +2786,7 @@
     "notes": ""
   },
   {
-    "id": "app-0199",
+    "id": "app-0200",
     "applied_at": "2026-11-29",
     "company": "SMB",
     "role": "Business Data Analyst",
@@ -2786,7 +2800,7 @@
     "notes": ""
   },
   {
-    "id": "app-0200",
+    "id": "app-0201",
     "applied_at": "2026-11-29",
     "company": "EBI",
     "role": "Commercial Business Analyst",
@@ -2800,7 +2814,7 @@
     "notes": ""
   },
   {
-    "id": "app-0201",
+    "id": "app-0202",
     "applied_at": "2026-11-29",
     "company": "AC",
     "role": "BI Developer / Data Analyst / Data Engineer - AI agents",
@@ -2814,7 +2828,7 @@
     "notes": ""
   },
   {
-    "id": "app-0202",
+    "id": "app-0203",
     "applied_at": "2026-11-29",
     "company": "SA",
     "role": "Senior Data Analyst",
@@ -2828,7 +2842,7 @@
     "notes": ""
   },
   {
-    "id": "app-0203",
+    "id": "app-0204",
     "applied_at": "2026-11-29",
     "company": "VBM",
     "role": "Data Analyst",
@@ -2842,7 +2856,7 @@
     "notes": ""
   },
   {
-    "id": "app-0204",
+    "id": "app-0205",
     "applied_at": "2026-11-29",
     "company": "FK",
     "role": "Data Analytics Engineer",
@@ -2856,7 +2870,7 @@
     "notes": ""
   },
   {
-    "id": "app-0205",
+    "id": "app-0206",
     "applied_at": "2026-11-29",
     "company": "RI",
     "role": "Operations Data Analyst (Subang)",
@@ -2870,7 +2884,7 @@
     "notes": ""
   },
   {
-    "id": "app-0206",
+    "id": "app-0207",
     "applied_at": "2026-11-29",
     "company": "SMB",
     "role": "Data Analyst",
@@ -2884,7 +2898,7 @@
     "notes": ""
   },
   {
-    "id": "app-0207",
+    "id": "app-0208",
     "applied_at": "2026-11-29",
     "company": "GH",
     "role": "Data Analytics & AI Product Analyst",
@@ -2898,7 +2912,7 @@
     "notes": ""
   },
   {
-    "id": "app-0208",
+    "id": "app-0209",
     "applied_at": "2026-11-29",
     "company": "SV",
     "role": "Data Analyst",
@@ -2912,7 +2926,7 @@
     "notes": ""
   },
   {
-    "id": "app-0209",
+    "id": "app-0210",
     "applied_at": "2026-11-29",
     "company": "APPBP",
     "role": "Data Analyst (US MNC)",
@@ -2926,7 +2940,7 @@
     "notes": ""
   },
   {
-    "id": "app-0210",
+    "id": "app-0211",
     "applied_at": "2026-11-29",
     "company": "NR",
     "role": "Data Analyst Engineer",
@@ -2940,7 +2954,7 @@
     "notes": ""
   },
   {
-    "id": "app-0211",
+    "id": "app-0212",
     "applied_at": "2026-11-29",
     "company": "KE",
     "role": "Data Intelligence Analyst",
@@ -2951,6 +2965,132 @@
     "source_url": "",
     "status": "Applied",
     "last_update": "2026-11-29",
+    "notes": ""
+  },
+  {
+    "id": "app-0213",
+    "applied_at": "2026-12-01",
+    "company": "EN",
+    "role": "Freelance Market Research Analyst - Malaysia",
+    "platform": "workable",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "app-0214",
+    "applied_at": "2026-12-01",
+    "company": "ST 2",
+    "role": "Business Internship - WFH/ Remote Job",
+    "platform": "smartrecruiters",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "app-0215",
+    "applied_at": "2026-12-01",
+    "company": "RDL",
+    "role": "AI Training Specialist - Python/Typescript Engineer",
+    "platform": "risedatalabs",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "app-0216",
+    "applied_at": "2026-12-01",
+    "company": "RDL",
+    "role": "AI Training Specialist - SQL Data Expert",
+    "platform": "risedatalabs",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "app-0217",
+    "applied_at": "2026-12-01",
+    "company": "GO",
+    "role": "Data Analyst",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "app-0218",
+    "applied_at": "2026-12-01",
+    "company": "PC",
+    "role": "Data Analyst Intern",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "app-0219",
+    "applied_at": "2026-12-01",
+    "company": "NR 2",
+    "role": "Business Data Analyst",
+    "platform": "glassdoor",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "app-0220",
+    "applied_at": "2026-12-01",
+    "company": "EN",
+    "role": "Freelance Report Writer - APAC",
+    "platform": "workable",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-01",
+    "notes": ""
+  },
+  {
+    "id": "app-0221",
+    "applied_at": "2026-12-01",
+    "company": "MD",
+    "role": "Indonesian Language Specialist - Freelance AI Trainer Project",
+    "platform": "greenhouse",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-01",
     "notes": ""
   }
 ]
