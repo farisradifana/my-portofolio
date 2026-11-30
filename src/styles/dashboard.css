@@ -615,14 +615,3 @@
   opacity: 0.4;
   cursor: not-allowed;
 }
-
-/* LinkedIn outreach (build-time numbers from src/data/outreach.public.json) */
-.outreach {
-  margin-top: 48px;
-}
-.outreach > h2 {
-  margin: 0;
-}
-.dash table.compact {
-  min-width: 480px;
-}

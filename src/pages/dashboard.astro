@@ -6,14 +6,6 @@
 import Base from '../layouts/Base.astro';
 import '../styles/dashboard.css';
 import { STATUSES } from '../lib/metrics';
-import { formatRate, outreachTiles, parseOutreach, tierLabel } from '../lib/outreach';
-import outreachRaw from '../data/outreach.public.json';
-
-// LinkedIn outreach numbers, rendered at build time (counts only, see lib/outreach.ts).
-const outreach = parseOutreach(outreachRaw);
-const outreachUpdated = outreach
-  ? new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'Asia/Jakarta' }).format(new Date(outreach.generated_at))
-  : '';
 ---
 
 <Base title="Job application dashboard | Faris Radifan Ahmad" description="Job application analytics." path="/dashboard/" noindex>
@@ -146,51 +138,6 @@ const outreachUpdated = outreach
           </section>
         </div>
       </div>
-
-      <section class="outreach" aria-labelledby="c-outreach">
-        <h2 id="c-outreach">LinkedIn outreach</h2>
-        <p class="lede">
-          After applying, the automation drafts one short message to the person who owns the hiring decision. Each
-          message is sent only after I approve it, with one follow-up at most.
-        </p>
-        {outreach && outreach.sent > 0 ? (
-          <>
-            <dl class="kpis">
-              {outreachTiles(outreach).map(([label, value]) => (
-                <div><dt>{label}</dt><dd>{value}</dd></div>
-              ))}
-            </dl>
-            <div class="grid">
-              <section class="card" aria-labelledby="c-tier">
-                <div class="card-head">
-                  <h2 id="c-tier">Reply rate by target</h2>
-                  <span class="sub">Updated {outreachUpdated}</span>
-                </div>
-                <div class="table-scroll">
-                  <table class="compact">
-                    <thead>
-                      <tr><th>Target</th><th>Sent</th><th>Replied</th><th>Positive</th><th>Reply rate</th></tr>
-                    </thead>
-                    <tbody>
-                      {outreach.by_tier.map((t) => (
-                        <tr>
-                          <td>{tierLabel(t.tier)}</td>
-                          <td class="center">{t.sent}</td>
-                          <td class="center">{t.replied}</td>
-                          <td class="center">{t.positive}</td>
-                          <td class="center">{formatRate(t.reply_rate)}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              </section>
-            </div>
-          </>
-        ) : (
-          <p class="empty">No outreach messages sent yet.</p>
-        )}
-      </section>
     </div>
   </div>
   <div class="tip" id="tip" role="tooltip" hidden></div>
