@@ -527,28 +527,57 @@ h3 {
 }
 .stats dt {
   order: 2;
-  margin-top: 8px;
+  margin-top: 12px;
   color: var(--muted);
   font-size: 14px;
   line-height: 1.4;
+  text-wrap: balance;
 }
 .stats div {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-width: 0;
 }
+/* Number row: prefix, value and suffix share one baseline and stay centred. */
 .stats dd {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
   font: 500 clamp(28px, 4vw, 40px) / 1 var(--font-display);
-  font-variant-numeric: tabular-nums;
+  /* Proportional digits: the wide tabular "1" made numbers look off-centre.
+     The locked span width keeps the count-up from shifting. */
+  font-variant-numeric: proportional-nums;
   letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+/* site.ts locks this width before the count-up, so the row never shifts. */
+.stats dd span {
+  display: inline-block;
+  text-align: right;
 }
 .stats dd small {
   font-size: 0.55em;
   color: var(--accent-ink);
   letter-spacing: 0;
 }
+.stats dd small:first-child {
+  margin-right: 0.3em;
+}
+.stats dd span + small {
+  margin-left: 0.08em;
+}
+/* Odd item out on two columns sits centred across the row. */
+.stats div:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
 @media (min-width: 720px) {
   .stats {
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .stats div:last-child:nth-child(odd) {
+    grid-column: auto;
   }
 }
 

@@ -58,11 +58,13 @@ const revealIo = new IntersectionObserver(
 document.querySelectorAll('.reveal, .bar').forEach((el) => revealIo.observe(el));
 
 // Stat counters. The final value is already in the HTML, so there is no layout
-// shift and nothing breaks without JS; the count-up only replays it.
-const format = new Intl.NumberFormat('en-US');
+// shift and nothing breaks without JS; the count-up only replays it. The
+// width of the final value is locked first, so the centred row stays still.
+const format = new Intl.NumberFormat(isId ? 'id-ID' : 'en-US');
 function countUp(el: HTMLElement) {
   const target = Number(el.dataset.count);
   if (reduceMotion || !Number.isFinite(target)) return;
+  el.style.minWidth = `${el.getBoundingClientRect().width}px`;
   const start = performance.now();
   const duration = 1200;
   const tick = (now: number) => {
