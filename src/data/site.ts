@@ -399,7 +399,7 @@ export const projects: Project[] = [
             { file: '1.png', alt: 'Power BI overview page: KPIs from every area, net sales against expenses by month, net sales by branch, a branch scorecard and alert cards for overdue POs, SKUs below reorder and open quarantine rows' },
             { file: '2.png', alt: 'Power BI sales page: net sales, year-on-year change, gross margin, transactions and units, with breakdowns by category, payment method and customer type and a top 10 salespeople table' },
             { file: '3.png', alt: 'Power BI service page: service revenue, orders, open orders and completion rate, labour against parts by branch and a list of open service orders' },
-            { file: '4.png', alt: 'Power BI procurement page for 2026: PO spend, open and overdue POs, overdue cost, top 10 suppliers and an overdue PO list' },
+            { file: '4.png', alt: 'Power BI procurement page: PO spend, open and overdue POs, overdue cost, PO spend by month and product category, top 10 suppliers and an overdue PO list' },
             { file: '5.png', alt: 'Power BI inventory page: stock value, units on hand and low-stock share by warehouse and category, with a list of SKUs below reorder point' },
             { file: '6.png', alt: 'Power BI people page: headcount, late and absence rates, attendance status by branch, headcount by department and employees with the most absences' },
             { file: '7.png', alt: 'Power BI expenses page: approved and pending expenses, rejection rate, breakdowns by category and department and the top 15 vendors' },
