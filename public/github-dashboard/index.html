@@ -6,14 +6,25 @@
 <meta name="description" content="Faris Radifan Ahmad: GitHub repositories, forks and stars grouped by topic.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <title>GitHub repository dashboard | Faris Radifan Ahmad</title>
+<!-- Same theme as the rest of the site (dark unless the visitor chose light). -->
+<script src="/theme-init.js"></script>
+<link rel="preload" href="/github-dashboard/app.js" as="script">
 <style>
   :root {
-    --bg: #f6f7f9; --panel: #ffffff; --text: #1d2330; --muted: #6a7282; --line: #e3e6eb;
+    color-scheme: dark;
+    --bg: #0b0f14; --panel: #151b23; --text: #e7eaef; --muted: #9aa3b1; --line: #263039;
+    --accent: #6b9cf2; --chip: #1f2730;
+  }
+  :root[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f7f5f0; --panel: #ffffff; --text: #1d2330; --muted: #6a7282; --line: #e3e6eb;
     --accent: #2f6fde; --chip: #eef1f5;
   }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #111418; --panel: #1a1e24; --text: #e7eaef; --muted: #9aa3b1; --line: #2b313a; --accent: #6b9cf2; --chip: #232932; }
-  }
+  /* The page is drawn by app.js. Keep it hidden until the first render so it
+     does not paint empty and then pop in; reveal anyway after 2s if the
+     script never runs. */
+  @keyframes reveal { to { visibility: visible; } }
+  html.js:not(.ready) body { visibility: hidden; animation: reveal 0s 2s forwards; }
   * { box-sizing: border-box; }
   body { margin: 0; font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
   a { color: inherit; }
@@ -66,9 +77,9 @@
   .tag.fork { background: #e4ecfb; color: #2556a8; }
   .tag.star { background: #fbf0d4; color: #8a5a00; }
   .tag.arch { background: var(--chip); color: var(--muted); }
-  @media (prefers-color-scheme: dark) {
-    .tag.own { background: #193826; color: #7fd49a; } .tag.fork { background: #1c2c4a; color: #9dbcf5; } .tag.star { background: #3a2f12; color: #f0c66a; }
-  }
+  :root:not([data-theme="light"]) .tag.own { background: #193826; color: #7fd49a; }
+  :root:not([data-theme="light"]) .tag.fork { background: #1c2c4a; color: #9dbcf5; }
+  :root:not([data-theme="light"]) .tag.star { background: #3a2f12; color: #f0c66a; }
   .empty { color: var(--muted); padding: 30px; text-align: center; }
   footer { color: var(--muted); font-size: 12px; padding: 0 32px 24px; }
 </style>

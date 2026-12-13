@@ -198,3 +198,5 @@ function render() {
   }
 }
 renderAll();
+// First render done: show the page (see the .ready rule in index.html).
+document.documentElement.classList.add("ready");
