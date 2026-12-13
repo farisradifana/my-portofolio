@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Faris Radifan Ahmad: GitHub repositories, forks and stars grouped by topic.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>GitHub repository dashboard | Faris Radifan Ahmad</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --panel: #ffffff; --text: #1d2330; --muted: #6a7282; --line: #e3e6eb;
+    --accent: #2f6fde; --chip: #eef1f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #111418; --panel: #1a1e24; --text: #e7eaef; --muted: #9aa3b1; --line: #2b313a; --accent: #6b9cf2; --chip: #232932; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+  a { color: inherit; }
+  .back { display: inline-block; margin-bottom: 10px; color: var(--accent); text-decoration: none; font-size: 13px; }
+  .back:hover { text-decoration: underline; }
+  header { padding: 24px 32px 8px; }
+  h1 { margin: 0; font-size: 22px; }
+  .sub { color: var(--muted); margin-top: 4px; }
+  .sub a { color: var(--accent); }
+  #refresh { margin-left: 8px; font: inherit; font-size: 13px; color: #fff; background: var(--accent); border: 0; border-radius: 7px; padding: 4px 12px; cursor: pointer; }
+  #refresh:disabled { opacity: .6; cursor: progress; }
+  .status { margin-left: 8px; font-size: 13px; }
+  .status.err { color: #dc2626; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; padding: 16px 32px; }
+  .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .kpi .v { font-size: 26px; font-weight: 650; font-variant-numeric: tabular-nums; }
+  .kpi .k { color: var(--muted); font-size: 13px; }
+  .layout { display: grid; grid-template-columns: 290px 1fr; gap: 20px; padding: 8px 32px 40px; align-items: start; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+  aside { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px; position: sticky; top: 12px; }
+  aside h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 4px 4px 10px; }
+  .cat { display: grid; grid-template-columns: 12px 1fr auto; gap: 8px; align-items: center; width: 100%; padding: 7px 8px; border: 0; background: none; color: inherit; font: inherit; text-align: left; border-radius: 7px; cursor: pointer; }
+  .cat:hover { background: var(--chip); }
+  .cat.on { background: var(--chip); font-weight: 600; }
+  .cat .dot { width: 10px; height: 10px; border-radius: 3px; }
+  .cat .n { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .cat .bar { grid-column: 2 / 4; height: 4px; border-radius: 2px; background: var(--line); overflow: hidden; margin-top: -2px; }
+  .cat .bar i { display: block; height: 100%; border-radius: 2px; }
+  .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
+  .tabs { display: inline-flex; background: var(--panel); border: 1px solid var(--line); border-radius: 9px; padding: 3px; }
+  .tabs button { border: 0; background: none; color: var(--muted); font: inherit; padding: 6px 12px; border-radius: 6px; cursor: pointer; }
+  .tabs button.on { background: var(--accent); color: #fff; }
+  input[type=search], select { font: inherit; color: inherit; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; }
+  input[type=search] { flex: 1; min-width: 200px; }
+  .count { color: var(--muted); font-size: 13px; }
+  section.group { margin-bottom: 22px; }
+  section.group h3 { display: flex; align-items: center; gap: 8px; font-size: 15px; margin: 0 0 10px; }
+  section.group h3 .dot { width: 10px; height: 10px; border-radius: 3px; }
+  section.group h3 .n { color: var(--muted); font-weight: 400; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 9px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
+  .card .top { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+  .card a.name { font-weight: 600; text-decoration: none; word-break: break-word; }
+  .card a.name:hover { color: var(--accent); text-decoration: underline; }
+  .card .owner { color: var(--muted); font-weight: 400; }
+  .card p { margin: 0; color: var(--muted); font-size: 13px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  .card .meta { display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; color: var(--muted); margin-top: auto; }
+  .tag { padding: 1px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 600; white-space: nowrap; }
+  .tag.own { background: #dff3e4; color: #1d6b35; }
+  .tag.fork { background: #e4ecfb; color: #2556a8; }
+  .tag.star { background: #fbf0d4; color: #8a5a00; }
+  .tag.arch { background: var(--chip); color: var(--muted); }
+  @media (prefers-color-scheme: dark) {
+    .tag.own { background: #193826; color: #7fd49a; } .tag.fork { background: #1c2c4a; color: #9dbcf5; } .tag.star { background: #3a2f12; color: #f0c66a; }
+  }
+  .empty { color: var(--muted); padding: 30px; text-align: center; }
+  footer { color: var(--muted); font-size: 12px; padding: 0 32px 24px; }
+</style>
+</head>
+<body>
+<header>
+  <a class="back" href="/#projects">&larr; Back to portfolio</a>
+  <h1>GitHub Repository Dashboard</h1>
+  <div class="sub">
+    <a href="https://github.com/farisradifana?tab=repositories" target="_blank" rel="noopener">@farisradifana</a> ·
+    repositories, forks and stars grouped by topic · data as of <b id="snap"></b>
+    <button id="refresh" type="button">↻ Refresh live data</button>
+    <span id="status" class="status" role="status"></span>
+  </div>
+</header>
+
+<div class="kpis" id="kpis"></div>
+
+<div class="layout">
+  <aside>
+    <h2>Categories</h2>
+    <div id="cats"></div>
+  </aside>
+  <main>
+    <div class="toolbar">
+      <div class="tabs" id="tabs"></div>
+      <input type="search" id="q" placeholder="Search name, description, owner…">
+      <select id="sort">
+        <option value="name">Sort: Name A–Z</option>
+        <option value="updated">Sort: Recently updated</option>
+        <option value="stars">Sort: Most stars</option>
+      </select>
+      <span class="count" id="count"></span>
+    </div>
+    <div id="list"></div>
+  </main>
+</div>
+
+<footer>Categories are assigned automatically from each repo's name, description and topics. Data from the public GitHub API; the Refresh button fetches it live (60 requests/hour limit per IP) and remembers the result in this browser.</footer>
+<script src="/github-dashboard/app.js" defer></script>
+</body>
+</html>

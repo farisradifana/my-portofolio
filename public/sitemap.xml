@@ -10,4 +10,7 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://farisradifana.my.id/" />
     <xhtml:link rel="alternate" hreflang="id" href="https://farisradifana.my.id/id/" />
   </url>
+  <url>
+    <loc>https://farisradifana.my.id/github-dashboard/</loc>
+  </url>
 </urlset>

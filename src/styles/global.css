@@ -911,6 +911,12 @@ h3 {
     gap: 32px;
   }
 }
+/* Wide screens: the small project cards sit three to a row. */
+@media (min-width: 1200px) {
+  .projects {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
 
 /* Skills */
 .skills-grid {

@@ -570,6 +570,14 @@ export const projects: Project[] = [
     href: '/dashboard/',
     linkLabel: 'Open the dashboard',
   },
+  {
+    title: 'GitHub repository dashboard',
+    kind: 'GitHub · 2026',
+    text: 'An interactive dashboard of my GitHub account: my own projects, forks and starred repositories, grouped by topic. KPI tiles, a category filter, search and sorting; the Refresh button pulls live data from the public GitHub API.',
+    tags: ['HTML', 'JavaScript', 'GitHub REST API'],
+    href: '/github-dashboard/',
+    linkLabel: 'Open the dashboard',
+  },
 ];
 
 /** Self-assessed proficiency, set by the site owner. */

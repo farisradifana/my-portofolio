@@ -397,6 +397,11 @@ export const projectTextId: Record<string, ProjectText> = {
     text: 'Situs statis di Cloudflare Workers dengan dashboard lamaran kerja: KPI, funnel, heatmap dan insight yang dihitung dari data tracker. Tampilan publik dibangun dari tracker asli, dengan perusahaan yang telah dilamar.',
     linkLabel: 'Buka dashboard',
   },
+  'GitHub repository dashboard': {
+    kind: 'GitHub · 2026',
+    text: 'Dashboard interaktif akun GitHub saya: project sendiri, fork, dan repositori yang saya beri bintang, dikelompokkan per topik. Dilengkapi KPI, filter kategori, pencarian, dan pengurutan; tombol Refresh mengambil data terbaru dari API publik GitHub.',
+    linkLabel: 'Buka dashboard',
+  },
 };
 
 export const skillChipsId = [
