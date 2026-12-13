@@ -906,6 +906,22 @@ h3 {
     grid-column: 1 / -1;
     padding: 32px;
   }
+  /* Small cards share row tracks (kind, title, text, tags, link), so tags and
+     links line up across a row whatever the title and text length. */
+  .project:not(.featured) {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 5;
+    row-gap: 0;
+    align-content: start;
+  }
+  .project:not(.featured) .tags {
+    align-self: start;
+  }
+  .project:not(.featured) .project-link {
+    align-self: end;
+    justify-self: start;
+  }
   .project-detail {
     grid-template-columns: repeat(3, 1fr);
     gap: 32px;
