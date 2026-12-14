@@ -338,6 +338,7 @@ export const projectTextId: Record<string, ProjectText> = {
     ],
   },
   'TikTok Operation': {
+    linkLabel: 'Buka dashboard live',
     kind: 'Platform tata kelola AI dan risiko operasional · simulasi marketplace · 2026',
     text: 'Simulasi marketplace social-commerce yang menemukan seller berisiko, membiarkan AI agent menyelidikinya, dan tetap menyerahkan setiap keputusan penindakan kepada reviewer manusia, dari 13 format file mentah sampai dashboard operasional sembilan halaman.',
     caseStudy: [

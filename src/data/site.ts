@@ -295,6 +295,101 @@ export interface CaseSection {
 
 export const projects: Project[] = [
   {
+    title: 'TikTok Operation',
+    kind: 'AI governance and operational risk platform · marketplace simulation · 2026',
+    text: 'A social-commerce marketplace simulation that finds risky sellers, lets AI agents investigate them and keeps every enforcement decision with a human reviewer, from 13 raw file formats to a nine-page operations dashboard.',
+    caseStudy: [
+      {
+        heading: 'Problem',
+        items: [
+          'Trust-and-safety teams face growing violation volume (counterfeits, misleading descriptions, fraud), data spread across many systems and file formats, slow investigations and inconsistent enforcement.',
+          'In the simulation, violations grew 37.7% in 90 days while investigation SLA fell to 74.4% and 23.5% of appealed actions were overturned.',
+        ],
+      },
+      {
+        heading: 'Users and questions',
+        items: [
+          'Operations leads: is the marketplace healthy, and which alerts need action today?',
+          'Risk analysts: which sellers are riskiest, and why?',
+          'Investigation and compliance teams: where are the bottlenecks, SLA breaches and repeat offenders?',
+          'Reviewers: which AI recommendations wait for a human decision?',
+        ],
+      },
+      {
+        heading: 'Why this dashboard model',
+        items: [
+          'An operational monitor with an executive overview on top, not a single scorecard: the users act on alerts and queues within the day, so every page links an alert to the list behind it.',
+          'Shared filters for period, seller, category, violation type, risk, status and team keep all nine pages on one definition of each number.',
+        ],
+      },
+      {
+        heading: 'Decisions it drives',
+        wide: true,
+        items: [
+          'P1 sellers and risk ranking: send the seller to review first (risk team).',
+          'Investigation SLA, case aging and bottlenecks: re-balance the queue by team and severity (investigation leads).',
+          'Violation growth by type and category: tighten listing review for that category (product compliance).',
+          'Appeal reversal rate: check enforcement quality before more actions are overturned (policy team).',
+          'Pending AI recommendations: approve, reject or modify; nothing is executed automatically (human reviewers).',
+        ],
+      },
+      {
+        heading: 'Architecture',
+        items: [
+          '100 raw files in 13 formats (CSV, XLSX, XLS, JSON, JSONL, XML, HTML, SQL dump, PDF, DOCX, TXT, EML) go through a Python ETL that detects the real format, standardises, de-duplicates, validates with pandera and reconciles keys. Rejected rows are kept with the reason.',
+          'Supabase PostgreSQL holds 18 tables in a governance schema with row-level security on every table, a read-only role for the dashboard and a separate role for the agents.',
+          'Risk scoring combines transparent rules with an Isolation Forest and a Random Forest, and ranks sellers into review priorities P1 to P4.',
+          'Five n8n AI agents (risk, policy, investigation, root cause, reporting) reach the data only through a FastAPI Governance API with fixed, parameterised queries. Every run is audited, and any enforcement recommendation opens a human review.',
+          'A Streamlit and Plotly dashboard reads through the read-only role.',
+        ],
+      },
+      {
+        heading: 'Model results',
+        items: [
+          'Random Forest on a held-out test split of 2,000 sellers: precision 0.960, recall 0.868, ROC-AUC 0.988.',
+          'Rule score baseline: precision 0.990 but recall 0.538. Isolation Forest (top 5%): recall 0.304.',
+          'Features exclude fields derived from the hidden label, and the SQL features are tested equal to the Python features.',
+        ],
+      },
+      {
+        heading: 'Data architecture page',
+        items: [
+          'Six layers shown with the project\'s own objects: ontology, taxonomy, knowledge graph, semantic model (metric catalogue), semantic layer (metric by dimension with the generated SQL) and metadata (profiling, lineage and data-quality flags).',
+        ],
+      },
+      {
+        heading: 'Limitations',
+        items: [
+          'Synthetic data: the patterns were designed into the generator, so model scores overstate what real data would give.',
+          'Runs on one machine, with no hosted deployment or per-user login. Automation metrics are defined but not measured yet, because little live agent traffic has been logged.',
+        ],
+      },
+    ],
+    note: 'Fictional simulation: about 390,000 synthetic records (10,000 sellers, 50,000 products, 200,000 transactions). All policies, teams, thresholds and SLAs are fictional. The project does not represent TikTok\'s internal architecture, policies, data or systems.',
+    tags: ['Python', 'PostgreSQL', 'Supabase', 'Machine learning', 'n8n', 'FastAPI', 'Streamlit'],
+    href: 'https://tiktok-operation.farisradifana.my.id',
+    linkLabel: 'Open the live dashboard',
+    gallery: {
+      dir: 'tiktok-operation',
+      images: [
+        { file: '01_executive_overview.png', alt: 'Executive overview: KPI tiles for sellers, products, transactions and violations, operational alerts with links, governance performance by week, and violation, risk, investigation and country breakdowns' },
+        { file: '02_seller_risk.png', alt: 'Seller risk page: high-risk and P1 seller counts, ML precision and recall on the test split, a risk ranking table, risk score distribution, category by country heatmap and ML confusion matrix' },
+        { file: '03_product_compliance.png', alt: 'Product compliance page: listings, high-risk share, violations per thousand listings, violation categories, listing compliance trend, policy by category matrix and appeal trends' },
+        { file: '04_investigations.png', alt: 'Investigations page: totals, average time, backlog, SLA achievement, processing trend, case aging, bottleneck analysis by severity, investigator performance and the oldest open cases' },
+        { file: '05_operational_efficiency.png', alt: 'Operational efficiency page: processing time, SLA, error rate, manual workload, processing time distribution, process bottlenecks, team performance, backlog and root causes of errors' },
+        { file: '06_ai_automation.png', alt: 'AI automation page: automation rate, AI classification precision, false positive rate, automated against manual time per process, detection source comparison, model evaluation and automation opportunity' },
+        { file: '07_human_review.png', alt: 'Human review page: one AI recommendation waiting for a reviewer decision, with priority, seller, recommended action, AI confidence and the recent agent runs' },
+        { file: '08_data_architecture_ontology.png', alt: 'Data architecture, ontology tab: entities and relationships from seller to appeal, and logical rules with their exception counts' },
+        { file: '09_data_architecture_taxonomy.png', alt: 'Data architecture, taxonomy tab: violation type and severity sunburst, product category by policy risk, the enforcement severity ladder and review priority rules' },
+        { file: '10_data_architecture_knowledge_graph.png', alt: 'Data architecture, knowledge graph tab: one fictional seller linked to its products, violations, investigations, enforcement actions and an appeal, with the triples below' },
+        { file: '11_data_architecture_semantic_model.png', alt: 'Data architecture, semantic model tab: the metric catalogue with each metric, its page, plain-language definition, formula and unit' },
+        { file: '12_data_architecture_semantic_layer.png', alt: 'Data architecture, semantic layer tab: data set, metric and dimension pickers drawing violations by month, with the generated SQL' },
+        { file: '13_data_architecture_metadata.png', alt: 'Data architecture, metadata tab: tables and row counts, column profiling, lineage from 13 source file formats through the ETL batch into the database tables, data quality flags and load history' },
+        { file: '14_ask_the_agents.png', alt: 'Ask the agents page: an AI agent explains why a fictional seller is high risk with evidence and confidence, and quotes the fictional counterfeit policy' },
+      ],
+    },
+  },
+  {
     title: 'Astra Data',
     kind: 'BI case study · Power BI and Tableau · 2026',
     text: 'One synthetic enterprise dataset for a multi-branch automotive group, monitored twice: an eight-page Power BI report and two Tableau workbooks, a standard schema and a star schema. Every page answers one question: how is this part of the business doing, and what needs attention now?',
@@ -457,99 +552,6 @@ export const projects: Project[] = [
       },
     ],
     tags: ['Power BI', 'DAX', 'Tableau', 'PostgreSQL', 'Supabase', 'Python', 'Star schema'],
-  },
-  {
-    title: 'TikTok Operation',
-    kind: 'AI governance and operational risk platform · marketplace simulation · 2026',
-    text: 'A social-commerce marketplace simulation that finds risky sellers, lets AI agents investigate them and keeps every enforcement decision with a human reviewer, from 13 raw file formats to a nine-page operations dashboard.',
-    caseStudy: [
-      {
-        heading: 'Problem',
-        items: [
-          'Trust-and-safety teams face growing violation volume (counterfeits, misleading descriptions, fraud), data spread across many systems and file formats, slow investigations and inconsistent enforcement.',
-          'In the simulation, violations grew 37.7% in 90 days while investigation SLA fell to 74.4% and 23.5% of appealed actions were overturned.',
-        ],
-      },
-      {
-        heading: 'Users and questions',
-        items: [
-          'Operations leads: is the marketplace healthy, and which alerts need action today?',
-          'Risk analysts: which sellers are riskiest, and why?',
-          'Investigation and compliance teams: where are the bottlenecks, SLA breaches and repeat offenders?',
-          'Reviewers: which AI recommendations wait for a human decision?',
-        ],
-      },
-      {
-        heading: 'Why this dashboard model',
-        items: [
-          'An operational monitor with an executive overview on top, not a single scorecard: the users act on alerts and queues within the day, so every page links an alert to the list behind it.',
-          'Shared filters for period, seller, category, violation type, risk, status and team keep all nine pages on one definition of each number.',
-        ],
-      },
-      {
-        heading: 'Decisions it drives',
-        wide: true,
-        items: [
-          'P1 sellers and risk ranking: send the seller to review first (risk team).',
-          'Investigation SLA, case aging and bottlenecks: re-balance the queue by team and severity (investigation leads).',
-          'Violation growth by type and category: tighten listing review for that category (product compliance).',
-          'Appeal reversal rate: check enforcement quality before more actions are overturned (policy team).',
-          'Pending AI recommendations: approve, reject or modify; nothing is executed automatically (human reviewers).',
-        ],
-      },
-      {
-        heading: 'Architecture',
-        items: [
-          '100 raw files in 13 formats (CSV, XLSX, XLS, JSON, JSONL, XML, HTML, SQL dump, PDF, DOCX, TXT, EML) go through a Python ETL that detects the real format, standardises, de-duplicates, validates with pandera and reconciles keys. Rejected rows are kept with the reason.',
-          'Supabase PostgreSQL holds 18 tables in a governance schema with row-level security on every table, a read-only role for the dashboard and a separate role for the agents.',
-          'Risk scoring combines transparent rules with an Isolation Forest and a Random Forest, and ranks sellers into review priorities P1 to P4.',
-          'Five n8n AI agents (risk, policy, investigation, root cause, reporting) reach the data only through a FastAPI Governance API with fixed, parameterised queries. Every run is audited, and any enforcement recommendation opens a human review.',
-          'A Streamlit and Plotly dashboard reads through the read-only role.',
-        ],
-      },
-      {
-        heading: 'Model results',
-        items: [
-          'Random Forest on a held-out test split of 2,000 sellers: precision 0.960, recall 0.868, ROC-AUC 0.988.',
-          'Rule score baseline: precision 0.990 but recall 0.538. Isolation Forest (top 5%): recall 0.304.',
-          'Features exclude fields derived from the hidden label, and the SQL features are tested equal to the Python features.',
-        ],
-      },
-      {
-        heading: 'Data architecture page',
-        items: [
-          'Six layers shown with the project\'s own objects: ontology, taxonomy, knowledge graph, semantic model (metric catalogue), semantic layer (metric by dimension with the generated SQL) and metadata (profiling, lineage and data-quality flags).',
-        ],
-      },
-      {
-        heading: 'Limitations',
-        items: [
-          'Synthetic data: the patterns were designed into the generator, so model scores overstate what real data would give.',
-          'Runs on one machine, with no hosted deployment or per-user login. Automation metrics are defined but not measured yet, because little live agent traffic has been logged.',
-        ],
-      },
-    ],
-    note: 'Fictional simulation: about 390,000 synthetic records (10,000 sellers, 50,000 products, 200,000 transactions). All policies, teams, thresholds and SLAs are fictional. The project does not represent TikTok\'s internal architecture, policies, data or systems.',
-    tags: ['Python', 'PostgreSQL', 'Supabase', 'Machine learning', 'n8n', 'FastAPI', 'Streamlit'],
-    gallery: {
-      dir: 'tiktok-operation',
-      images: [
-        { file: '01_executive_overview.png', alt: 'Executive overview: KPI tiles for sellers, products, transactions and violations, operational alerts with links, governance performance by week, and violation, risk, investigation and country breakdowns' },
-        { file: '02_seller_risk.png', alt: 'Seller risk page: high-risk and P1 seller counts, ML precision and recall on the test split, a risk ranking table, risk score distribution, category by country heatmap and ML confusion matrix' },
-        { file: '03_product_compliance.png', alt: 'Product compliance page: listings, high-risk share, violations per thousand listings, violation categories, listing compliance trend, policy by category matrix and appeal trends' },
-        { file: '04_investigations.png', alt: 'Investigations page: totals, average time, backlog, SLA achievement, processing trend, case aging, bottleneck analysis by severity, investigator performance and the oldest open cases' },
-        { file: '05_operational_efficiency.png', alt: 'Operational efficiency page: processing time, SLA, error rate, manual workload, processing time distribution, process bottlenecks, team performance, backlog and root causes of errors' },
-        { file: '06_ai_automation.png', alt: 'AI automation page: automation rate, AI classification precision, false positive rate, automated against manual time per process, detection source comparison, model evaluation and automation opportunity' },
-        { file: '07_human_review.png', alt: 'Human review page: one AI recommendation waiting for a reviewer decision, with priority, seller, recommended action, AI confidence and the recent agent runs' },
-        { file: '08_data_architecture_ontology.png', alt: 'Data architecture, ontology tab: entities and relationships from seller to appeal, and logical rules with their exception counts' },
-        { file: '09_data_architecture_taxonomy.png', alt: 'Data architecture, taxonomy tab: violation type and severity sunburst, product category by policy risk, the enforcement severity ladder and review priority rules' },
-        { file: '10_data_architecture_knowledge_graph.png', alt: 'Data architecture, knowledge graph tab: one fictional seller linked to its products, violations, investigations, enforcement actions and an appeal, with the triples below' },
-        { file: '11_data_architecture_semantic_model.png', alt: 'Data architecture, semantic model tab: the metric catalogue with each metric, its page, plain-language definition, formula and unit' },
-        { file: '12_data_architecture_semantic_layer.png', alt: 'Data architecture, semantic layer tab: data set, metric and dimension pickers drawing violations by month, with the generated SQL' },
-        { file: '13_data_architecture_metadata.png', alt: 'Data architecture, metadata tab: tables and row counts, column profiling, lineage from 13 source file formats through the ETL batch into the database tables, data quality flags and load history' },
-        { file: '14_ask_the_agents.png', alt: 'Ask the agents page: an AI agent explains why a fictional seller is high risk with evidence and confidence, and quotes the fictional counterfeit policy' },
-      ],
-    },
   },
   {
     title: 'AI Sales Intelligence Telco',
