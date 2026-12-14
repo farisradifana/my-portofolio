@@ -337,6 +337,78 @@ export const projectTextId: Record<string, ProjectText> = {
       },
     ],
   },
+  'TikTok Operation': {
+    kind: 'Platform tata kelola AI dan risiko operasional · simulasi marketplace · 2026',
+    text: 'Simulasi marketplace social-commerce yang menemukan seller berisiko, membiarkan AI agent menyelidikinya, dan tetap menyerahkan setiap keputusan penindakan kepada reviewer manusia, dari 13 format file mentah sampai dashboard operasional sembilan halaman.',
+    caseStudy: [
+      {
+        heading: 'Masalah',
+        items: [
+          'Tim trust-and-safety menghadapi volume pelanggaran yang terus naik (barang palsu, deskripsi menyesatkan, penipuan), data yang tersebar di banyak sistem dan format file, investigasi yang lambat, dan penindakan yang tidak konsisten.',
+          'Dalam simulasi, pelanggaran naik 37,7% dalam 90 hari, sementara SLA investigasi turun ke 74,4% dan 23,5% penindakan yang dibanding dibatalkan.',
+        ],
+      },
+      {
+        heading: 'Pengguna dan pertanyaan',
+        items: [
+          'Pimpinan operasional: apakah marketplace sehat, dan alert mana yang perlu ditindaklanjuti hari ini?',
+          'Analis risiko: seller mana yang paling berisiko, dan mengapa?',
+          'Tim investigasi dan compliance: di mana bottleneck, pelanggaran SLA, dan pelanggar berulang?',
+          'Reviewer: rekomendasi AI mana yang menunggu keputusan manusia?',
+        ],
+      },
+      {
+        heading: 'Mengapa model dashboard ini',
+        items: [
+          'Monitor operasional dengan ringkasan eksekutif di atas, bukan satu scorecard: pengguna menindaklanjuti alert dan antrean dalam hari yang sama, jadi setiap halaman menghubungkan alert ke daftar di baliknya.',
+          'Filter bersama untuk periode, seller, kategori, jenis pelanggaran, risiko, status, dan tim membuat kesembilan halaman memakai definisi angka yang sama.',
+        ],
+      },
+      {
+        heading: 'Keputusan yang didorong',
+        wide: true,
+        items: [
+          'Seller P1 dan peringkat risiko: kirim seller ke review lebih dulu (tim risiko).',
+          'SLA investigasi, umur kasus, dan bottleneck: seimbangkan ulang antrean per tim dan tingkat keparahan (pimpinan investigasi).',
+          'Pertumbuhan pelanggaran per jenis dan kategori: perketat review listing untuk kategori itu (product compliance).',
+          'Tingkat pembatalan banding: cek kualitas penindakan sebelum makin banyak yang dibatalkan (tim kebijakan).',
+          'Rekomendasi AI yang tertunda: setujui, tolak, atau ubah; tidak ada yang dijalankan otomatis (reviewer manusia).',
+        ],
+      },
+      {
+        heading: 'Arsitektur',
+        items: [
+          '100 file mentah dalam 13 format (CSV, XLSX, XLS, JSON, JSONL, XML, HTML, SQL dump, PDF, DOCX, TXT, EML) melewati ETL Python yang mendeteksi format sebenarnya, menstandarkan, menghapus duplikat, memvalidasi dengan pandera, dan merekonsiliasi key. Baris yang ditolak disimpan beserta alasannya.',
+          'Supabase PostgreSQL menyimpan 18 tabel di skema governance dengan row-level security di setiap tabel, role read-only untuk dashboard, dan role terpisah untuk agent.',
+          'Skor risiko menggabungkan aturan yang transparan dengan Isolation Forest dan Random Forest, lalu mengurutkan seller ke prioritas review P1 sampai P4.',
+          'Lima AI agent n8n (risiko, kebijakan, investigasi, akar masalah, pelaporan) hanya mengakses data lewat Governance API FastAPI dengan query tetap yang terparameterisasi. Setiap run diaudit, dan setiap rekomendasi penindakan membuka review manusia.',
+          'Dashboard Streamlit dan Plotly membaca data lewat role read-only.',
+        ],
+      },
+      {
+        heading: 'Hasil model',
+        items: [
+          'Random Forest pada test split 2.000 seller yang disisihkan: precision 0,960, recall 0,868, ROC-AUC 0,988.',
+          'Baseline skor aturan: precision 0,990 tetapi recall 0,538. Isolation Forest (5% teratas): recall 0,304.',
+          'Fitur tidak memakai kolom yang diturunkan dari label tersembunyi, dan fitur SQL diuji sama dengan fitur Python.',
+        ],
+      },
+      {
+        heading: 'Halaman arsitektur data',
+        items: [
+          'Enam lapisan ditampilkan dengan objek project ini sendiri: ontologi, taksonomi, knowledge graph, semantic model (katalog metrik), semantic layer (metrik per dimensi beserta SQL yang dihasilkan), dan metadata (profiling, lineage, dan flag kualitas data).',
+        ],
+      },
+      {
+        heading: 'Keterbatasan',
+        items: [
+          'Data sintetis: pola sengaja dibuat di generator, jadi skor model lebih tinggi daripada yang akan didapat dari data nyata.',
+          'Berjalan di satu mesin, tanpa deployment hosted atau login per pengguna. Metrik otomasi sudah didefinisikan tetapi belum terukur, karena traffic agent live yang tercatat masih sedikit.',
+        ],
+      },
+    ],
+    note: 'Simulasi fiktif: sekitar 390.000 record sintetis (10.000 seller, 50.000 produk, 200.000 transaksi). Semua kebijakan, tim, ambang batas, dan SLA bersifat fiktif. Project ini tidak mewakili arsitektur, kebijakan, data, atau sistem internal TikTok.',
+  },
   'AI Sales Intelligence Telco': {
     kind: 'Prototipe asisten penjualan WhatsApp · 2026',
     text: 'Asisten WhatsApp untuk tim distribusi telekomunikasi di Jawa Timur. Sales lapangan mencatat sell-in dan menanyakan stok, target dan peringkat lewat chat. AI berada di belakang tools, bukan di depan data.',
