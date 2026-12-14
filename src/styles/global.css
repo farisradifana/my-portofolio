@@ -926,6 +926,22 @@ h3 {
     grid-template-columns: repeat(3, 1fr);
     gap: 32px;
   }
+  /* A full-width section balances its bullets over two columns, so a long list
+     reads as a tidy block instead of one stretched line per bullet. */
+  .project-detail .wide > ul,
+  .project-detail .wide > ol {
+    columns: 2;
+    column-gap: 48px;
+  }
+  .project-detail .wide li {
+    break-inside: avoid;
+  }
+  .project-detail .wide li + li {
+    margin-top: 0;
+  }
+  .project-detail .wide li {
+    padding-bottom: 8px;
+  }
 }
 /* Wide screens: the small project cards sit three to a row. */
 @media (min-width: 1200px) {

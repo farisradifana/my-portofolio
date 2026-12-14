@@ -378,6 +378,7 @@ export const projectTextId: Record<string, ProjectText> = {
       },
       {
         heading: 'Arsitektur',
+        wide: true,
         items: [
           '100 file mentah dalam 13 format (CSV, XLSX, XLS, JSON, JSONL, XML, HTML, SQL dump, PDF, DOCX, TXT, EML) melewati ETL Python yang mendeteksi format sebenarnya, menstandarkan, menghapus duplikat, memvalidasi dengan pandera, dan merekonsiliasi key. Baris yang ditolak disimpan beserta alasannya.',
           'Supabase PostgreSQL menyimpan 18 tabel di skema governance dengan row-level security di setiap tabel, role read-only untuk dashboard, dan role terpisah untuk agent.',
@@ -404,7 +405,7 @@ export const projectTextId: Record<string, ProjectText> = {
         heading: 'Keterbatasan',
         items: [
           'Data sintetis: pola sengaja dibuat di generator, jadi skor model lebih tinggi daripada yang akan didapat dari data nyata.',
-          'Berjalan di satu mesin, tanpa deployment hosted atau login per pengguna. Metrik otomasi sudah didefinisikan tetapi belum terukur, karena traffic agent live yang tercatat masih sedikit.',
+          'Di-hosting di Cloudflare Containers tanpa login per pengguna, jadi Ask the agents dibatasi per pengunjung dan per hari. Metrik otomasi sudah didefinisikan tetapi belum terukur, karena traffic agent live yang tercatat masih sedikit.',
         ],
       },
     ],

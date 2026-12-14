@@ -335,6 +335,7 @@ export const projects: Project[] = [
       },
       {
         heading: 'Architecture',
+        wide: true,
         items: [
           '100 raw files in 13 formats (CSV, XLSX, XLS, JSON, JSONL, XML, HTML, SQL dump, PDF, DOCX, TXT, EML) go through a Python ETL that detects the real format, standardises, de-duplicates, validates with pandera and reconciles keys. Rejected rows are kept with the reason.',
           'Supabase PostgreSQL holds 18 tables in a governance schema with row-level security on every table, a read-only role for the dashboard and a separate role for the agents.',
@@ -361,7 +362,7 @@ export const projects: Project[] = [
         heading: 'Limitations',
         items: [
           'Synthetic data: the patterns were designed into the generator, so model scores overstate what real data would give.',
-          'Runs on one machine, with no hosted deployment or per-user login. Automation metrics are defined but not measured yet, because little live agent traffic has been logged.',
+          'Hosted on Cloudflare Containers without per-user login, so Ask the agents is limited per visitor and per day. Automation metrics are defined but not measured yet, because little live agent traffic has been logged.',
         ],
       },
     ],
