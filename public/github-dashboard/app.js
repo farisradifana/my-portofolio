@@ -4,9 +4,14 @@ let DATA = [{"name":"3dviz-pro-max","owner":"farisradifana","url":"https://githu
 let SNAPSHOT = "2026-12-13";
 
 // Use the last live refresh, if one was saved in this browser.
+// The page refreshes itself from GitHub when this browser's copy is older than AUTO_REFRESH_MS, so new pushes and
+// new repos show without a rebuild. Each refresh costs about 3 of the 60 unauthenticated GitHub requests per hour.
+const AUTO_REFRESH_MS = 60 * 60 * 1000;
+let fetchedAt = 0;
 try {
   const cached = JSON.parse(localStorage.getItem(CACHE_KEY) || "null");
   if (cached && Array.isArray(cached.data) && cached.snap > SNAPSHOT) { DATA = cached.data; SNAPSHOT = cached.snap; }
+  if (cached && Number.isFinite(cached.at)) fetchedAt = cached.at;
 } catch (e) { /* ignore bad cache */ }
 
 // Same keyword rules as the build script; first match wins.
@@ -53,9 +58,9 @@ async function fetchAll(path) {
   }
   return out;
 }
-async function refresh() {
+async function refresh(auto = false) {
   const btn = $("refresh"), st = $("status");
-  btn.disabled = true; st.className = "status"; st.textContent = "Fetching from GitHub…";
+  btn.disabled = true; st.className = "status"; st.textContent = auto ? "Updating from GitHub…" : "Fetching from GitHub…";
   try {
     const [repos, stars] = await Promise.all([fetchAll("repos"), fetchAll("starred")]);
     DATA = [
@@ -63,12 +68,16 @@ async function refresh() {
       ...stars.map(r => toRow(r, "star")),
     ];
     SNAPSHOT = new Date().toISOString().slice(0, 16).replace("T", " ") + " UTC";
-    try { localStorage.setItem(CACHE_KEY, JSON.stringify({ snap: SNAPSHOT, data: DATA })); } catch (e) { /* storage full or blocked */ }
+    fetchedAt = Date.now();
+    try { localStorage.setItem(CACHE_KEY, JSON.stringify({ snap: SNAPSHOT, data: DATA, at: fetchedAt })); } catch (e) { /* storage full or blocked */ }
     st.textContent = "Updated: " + repos.length + " repos, " + stars.length + " stars.";
     renderAll();
   } catch (e) {
-    st.className = "status err";
-    st.textContent = e instanceof TypeError ? "Could not reach GitHub (offline or blocked)." : e.message;
+    // An automatic refresh that fails keeps the saved data and says so quietly; a click shows the error.
+    st.className = auto ? "status" : "status err";
+    st.textContent = auto
+      ? "Showing saved data; live update failed."
+      : e instanceof TypeError ? "Could not reach GitHub (offline or blocked)." : e.message;
   } finally {
     btn.disabled = false;
   }
@@ -110,7 +119,7 @@ function renderHeader() {
   }
 }
 function renderAll() { renderHeader(); render(); }
-$("refresh").onclick = refresh;
+$("refresh").onclick = () => refresh();
 
 // Tabs
 for (const [key, label] of TABS) {
@@ -200,3 +209,4 @@ function render() {
 renderAll();
 // First render done: show the page (see the .ready rule in index.html).
 document.documentElement.classList.add("ready");
+if (Date.now() - fetchedAt > AUTO_REFRESH_MS) refresh(true);
