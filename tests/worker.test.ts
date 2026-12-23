@@ -155,6 +155,26 @@ describe('sync-tracker', () => {
     expect(parseApplications(applications).ok).toBe(true);
   });
 
+  it('marks an expired posting Closed without hiding a real reply', () => {
+    const csv = [
+      header,
+      '2026-11-01,Telco A,Analyst,88,APPLIED,Jobstreet,,,,,,',
+      '2026-11-02,Bank B,Analyst,70,APPLIED,Jobstreet,,,,,,',
+      '2026-11-03,Shop C,Analyst,70,APPLIED,Jobstreet,,,,,,',
+      '2026-11-09,Telco A,Analyst,88,APPLIED,Jobstreet,,,,OUTCOME:UNCLEAR — job closed: posting expired,,',
+      '2026-11-05,Bank B,Analyst,70,APPLIED,Jobstreet,,,,OUTCOME:REJECTION — No,,',
+      '2026-11-09,Bank B,Analyst,70,APPLIED,Jobstreet,,,,OUTCOME:UNCLEAR — job closed: posting expired,,',
+      '2026-11-09,Shop C,Analyst,70,APPLIED,Jobstreet,,,,OUTCOME:UNCLEAR — recruiter asked a question,,',
+    ].join('\n');
+    const { applications } = mapTracker(parseCsv(csv));
+    expect(applications.map((a) => [a.company, a.status, a.last_update])).toEqual([
+      ['Telco A', 'Closed', '2026-11-09'],
+      ['Bank B', 'Rejected', '2026-11-05'],
+      ['Shop C', 'Applied', '2026-11-03'],
+    ]);
+    expect(parseApplications(applications).ok).toBe(true);
+  });
+
   it('returns nothing for a header-only tracker', () => {
     expect(mapTracker(parseCsv(header + '\n'))).toEqual({ applications: [], skipped: [] });
   });

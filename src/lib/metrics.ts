@@ -1,7 +1,7 @@
 // Pure analytics over job applications. No DOM, no network: shared by the
 // dashboard page and unit tests. Every number shown on the dashboard comes from here.
 
-export const STATUSES = ['Applied', 'Viewed', 'Assessment', 'Interview', 'Offer', 'Rejected', 'Ghosted'] as const;
+export const STATUSES = ['Applied', 'Viewed', 'Assessment', 'Interview', 'Offer', 'Rejected', 'Ghosted', 'Closed'] as const;
 export type Status = (typeof STATUSES)[number];
 
 export interface Application {
@@ -29,7 +29,8 @@ export const daysBetween = (a: string, b: string) => Math.round((toDay(b) - toDa
 /** An employer reply of any kind. "Viewed" is a signal, not a reply. */
 const RESPONDED: ReadonlySet<Status> = new Set(['Assessment', 'Interview', 'Offer', 'Rejected']);
 const INTERVIEWED: ReadonlySet<Status> = new Set(['Interview', 'Offer']);
-const CLOSED: ReadonlySet<Status> = new Set(['Rejected', 'Ghosted']);
+// Closed: the employer took the posting down before replying.
+const CLOSED: ReadonlySet<Status> = new Set(['Rejected', 'Ghosted', 'Closed']);
 
 export const pct = (part: number, whole: number) => (whole === 0 ? null : (part / whole) * 100);
 
@@ -127,7 +128,7 @@ export function countRoles(apps: Application[], limit?: number): Bucket[] {
 }
 
 /**
- * Applications that reached at least each stage. Rejected/Ghosted rows do not
+ * Applications that reached at least each stage. Rejected/Ghosted/Closed rows do not
  * record how far they got, so they count toward "Applied" only.
  */
 export function funnel(apps: Application[]): Bucket[] {

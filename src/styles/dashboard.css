@@ -9,6 +9,7 @@
   --st-offer: #d55181;
   --st-ghosted: #9085e9;
   --st-rejected: #e66767;
+  --st-closed: #8a929c;
   /* Sequential blue, low to high. On dark the low end sits near the surface. */
   --heat-0: rgb(232 237 242 / 0.07);
   --heat-1: #104281;
@@ -25,6 +26,7 @@
   --st-offer: #e87ba4;
   --st-ghosted: #6250d6;
   --st-rejected: #e34948;
+  --st-closed: #6e7781;
   --heat-0: rgb(20 26 33 / 0.07);
   --heat-1: #9ec5f4;
   --heat-2: #6da7ec;

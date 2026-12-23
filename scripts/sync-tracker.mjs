@@ -22,6 +22,10 @@ const REPLY_STATUS = new Map([
   ['ASSESSMENT', 'Assessment'],
   ['REJECTION', 'Rejected'],
 ]);
+// An UNCLEAR reply whose text starts with this means the posting expired or was
+// closed. It ends an open application but never hides an employer's real reply.
+const JOB_CLOSED = /^job closed\b/i;
+const OPEN = new Set(['Applied', 'Viewed']);
 
 /** RFC 4180 parser: quoted fields, doubled quotes, CRLF or LF. Returns rows of cells. */
 export function parseCsv(text) {
@@ -88,7 +92,10 @@ export function mapTracker(rows) {
     const key = get(row, 'job_url') || `${company}|${role}`;
     const note = get(row, 'notes');
     if (note.startsWith(OUTCOME_PREFIX)) {
-      const status = REPLY_STATUS.get(note.slice(OUTCOME_PREFIX.length).split(' ', 1)[0]);
+      const body = note.slice(OUTCOME_PREFIX.length);
+      const cls = body.split(' ', 1)[0];
+      const text = body.slice(cls.length).replace(/^\s*[—-]\s*/, '');
+      const status = REPLY_STATUS.get(cls) ?? (cls === 'UNCLEAR' && JOB_CLOSED.test(text) ? 'Closed' : undefined);
       if (status) replies.push({ key, date, status, line: i + 2 });
       return;
     }
@@ -114,8 +121,11 @@ export function mapTracker(rows) {
   for (const reply of replies.sort((a, b) => a.date.localeCompare(b.date))) {
     const sent = (byJob.get(reply.key) ?? []).filter((a) => a.applied_at <= reply.date);
     const target = sent.sort((a, b) => a.applied_at.localeCompare(b.applied_at)).at(-1);
-    if (target) Object.assign(target, { status: reply.status, last_update: reply.date });
-    else skipped.push({ line: reply.line, reason: 'reply matches no application' });
+    if (!target) {
+      skipped.push({ line: reply.line, reason: 'reply matches no application' });
+      continue;
+    }
+    if (reply.status !== 'Closed' || OPEN.has(target.status)) Object.assign(target, { status: reply.status, last_update: reply.date });
   }
   return { applications, skipped };
 }
