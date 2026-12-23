@@ -175,6 +175,16 @@ describe('sync-tracker', () => {
     expect(parseApplications(applications).ok).toBe(true);
   });
 
+  it('gives two identical-looking applications different ids', () => {
+    const row = '2026-11-22,Metals Co,Junior Analyst,70,APPLIED,Jobstreet,,,,';
+    const csv = [header, `${row}first email,,`, `${row}second email,,`, '2026-11-23,Other,Analyst,70,APPLIED,Jobstreet,,,,,,'].join('\n');
+    const { applications } = mapTracker(parseCsv(csv));
+    expect(new Set(applications.map((a) => a.id)).size).toBe(3);
+    // The first copy keeps the id it had before duplicates were told apart.
+    const single = mapTracker(parseCsv([header, `${row}first email,,`].join('\n'))).applications;
+    expect(applications[0]!.id).toBe(single[0]!.id);
+  });
+
   it('returns nothing for a header-only tracker', () => {
     expect(mapTracker(parseCsv(header + '\n'))).toEqual({ applications: [], skipped: [] });
   });

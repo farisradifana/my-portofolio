@@ -27,6 +27,19 @@ const REPLY_STATUS = new Map([
 const JOB_CLOSED = /^job closed\b/i;
 const OPEN = new Set(['Applied', 'Viewed']);
 
+/**
+ * Id derived from a row's content. Two separate applications with the same date,
+ * company, role and link would collide, so the second and later ones add their
+ * occurrence number. The first keeps the plain hash, so existing ids do not change.
+ */
+function applicationId(content, counts) {
+  const hash = (v) => createHash('sha256').update(v).digest('hex').slice(0, 24);
+  const base = hash(content);
+  const n = (counts.get(base) ?? 0) + 1;
+  counts.set(base, n);
+  return n === 1 ? base : hash(`${content}|#${n}`);
+}
+
 /** RFC 4180 parser: quoted fields, doubled quotes, CRLF or LF. Returns rows of cells. */
 export function parseCsv(text) {
   const rows = [];
@@ -79,6 +92,7 @@ export function mapTracker(rows) {
   const applications = [];
   const replies = [];
   const byJob = new Map(); // job key -> its applications
+  const idCount = new Map(); // base id -> rows that produced it
   const skipped = [];
   body.forEach((row, i) => {
     if (get(row, 'status').toUpperCase() !== 'APPLIED') return;
@@ -101,7 +115,7 @@ export function mapTracker(rows) {
     }
     const url = get(row, 'job_url') || get(row, 'ats_url');
     const application = {
-      id: createHash('sha256').update([date, company, role, url].join('|').toLowerCase()).digest('hex').slice(0, 24),
+      id: applicationId([date, company, role, url].join('|').toLowerCase(), idCount),
       applied_at: date,
       company,
       role,
