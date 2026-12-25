@@ -5441,8 +5441,8 @@
     "work_type": "",
     "seniority": "",
     "source_url": "",
-    "status": "Applied",
-    "last_update": "2026-12-21",
+    "status": "Rejected",
+    "last_update": "2026-12-24",
     "notes": ""
   },
   {
@@ -5567,8 +5567,8 @@
     "work_type": "",
     "seniority": "",
     "source_url": "",
-    "status": "Applied",
-    "last_update": "2026-12-22",
+    "status": "Rejected",
+    "last_update": "2026-12-24",
     "notes": ""
   },
   {
@@ -5735,8 +5735,8 @@
     "work_type": "",
     "seniority": "",
     "source_url": "",
-    "status": "Applied",
-    "last_update": "2026-12-22",
+    "status": "Closed",
+    "last_update": "2026-12-25",
     "notes": ""
   },
   {
@@ -5749,8 +5749,8 @@
     "work_type": "",
     "seniority": "",
     "source_url": "",
-    "status": "Applied",
-    "last_update": "2026-12-22",
+    "status": "Rejected",
+    "last_update": "2026-12-24",
     "notes": ""
   },
   {
@@ -5805,8 +5805,8 @@
     "work_type": "",
     "seniority": "",
     "source_url": "",
-    "status": "Applied",
-    "last_update": "2026-12-22",
+    "status": "Rejected",
+    "last_update": "2026-12-24",
     "notes": ""
   },
   {
@@ -5819,8 +5819,8 @@
     "work_type": "",
     "seniority": "",
     "source_url": "",
-    "status": "Applied",
-    "last_update": "2026-12-22",
+    "status": "Rejected",
+    "last_update": "2026-12-24",
     "notes": ""
   },
   {
@@ -6073,6 +6073,146 @@
     "source_url": "",
     "status": "Applied",
     "last_update": "2026-12-23",
+    "notes": ""
+  },
+  {
+    "id": "app-0435",
+    "applied_at": "2026-12-24",
+    "company": "PN",
+    "role": "Data Analyst & Engineer - Finance",
+    "platform": "linkedin",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-24",
+    "notes": ""
+  },
+  {
+    "id": "app-0436",
+    "applied_at": "2026-12-24",
+    "company": "JT",
+    "role": "AI for Networking Sales, APJC",
+    "platform": "linkedin",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-24",
+    "notes": ""
+  },
+  {
+    "id": "app-0437",
+    "applied_at": "2026-12-24",
+    "company": "AF 2",
+    "role": "Data Analyst",
+    "platform": "linkedin",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-24",
+    "notes": ""
+  },
+  {
+    "id": "app-0438",
+    "applied_at": "2026-12-24",
+    "company": "AI 3",
+    "role": "Data Analytics",
+    "platform": "linkedin",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-24",
+    "notes": ""
+  },
+  {
+    "id": "app-0439",
+    "applied_at": "2026-12-24",
+    "company": "LI",
+    "role": "Data Analyst",
+    "platform": "linkedin",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-24",
+    "notes": ""
+  },
+  {
+    "id": "app-0440",
+    "applied_at": "2026-12-24",
+    "company": "PP 2",
+    "role": "Junior Data Research Analyst",
+    "platform": "linkedin",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-24",
+    "notes": ""
+  },
+  {
+    "id": "app-0441",
+    "applied_at": "2026-12-24",
+    "company": "PT. SIF",
+    "role": "MIS Staff (Ms. Excel Expert)",
+    "platform": "jobstreet",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-24",
+    "notes": ""
+  },
+  {
+    "id": "app-0442",
+    "applied_at": "2026-12-24",
+    "company": "JT",
+    "role": "Retail Sales Analyst",
+    "platform": "linkedin",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-24",
+    "notes": ""
+  },
+  {
+    "id": "app-0443",
+    "applied_at": "2026-12-24",
+    "company": "ST",
+    "role": "Sales Analyst (Modern Trade)",
+    "platform": "linkedin",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-24",
+    "notes": ""
+  },
+  {
+    "id": "app-0444",
+    "applied_at": "2026-12-25",
+    "company": "PT. GE",
+    "role": "Data Analyst",
+    "platform": "email",
+    "location": "",
+    "work_type": "",
+    "seniority": "",
+    "source_url": "",
+    "status": "Applied",
+    "last_update": "2026-12-25",
     "notes": ""
   }
 ]
