@@ -3,6 +3,7 @@ import '../styles/global.css';
 import interUrl from '../assets/inter.woff2?url';
 import groteskUrl from '../assets/space-grotesk.woff2?url';
 import Icon from '../components/Icon.astro';
+import DataBackground from '../components/DataBackground.astro';
 import { site } from '../data/site';
 import { getContent } from '../data/content';
 import { socials } from '../data/socials';
@@ -100,6 +101,7 @@ const jsonLd = {
   </head>
   <body>
     <a class="skip" href="#main">{t.skip}</a>
+    <DataBackground />
     <header class="nav">
       <div class="wrap">
         <a class="brand" href={`${alternates?.[lang] ?? '/'}#home`} aria-label={`${site.name}, ${t.homeLabel}`}>F<span>R</span></a>
@@ -144,7 +146,7 @@ const jsonLd = {
 
     <footer class="footer">
       <div class="wrap">
-        <p>© {new Date().getFullYear()} {site.name}</p>
+        <p>© {new Date().getFullYear()} {site.name} · Kulon Progo, Special Region of Yogyakarta, Indonesia</p>
         <a href="#main" class="btn btn-ghost"><Icon name="arrow-up" />{t.backToTop}</a>
       </div>
     </footer>

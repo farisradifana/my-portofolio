@@ -1,0 +1,91 @@
+---
+/*
+  Decorative, data-themed background: a fixed SVG layer behind the page.
+  It draws a source-to-warehouse-to-dashboard pipeline with drifting flow lines, a KPI line that
+  draws itself with a marker riding it, pulsing bars, a slowly turning donut and a scatter cluster.
+  Pure SVG + CSS (styles in global.css under "Data background"), no script, so it fits the CSP.
+  Colours come from the theme tokens, so it follows the light/dark switch.
+  Motion stops under prefers-reduced-motion.
+*/
+const kpi = 'M120 812 L270 770 L410 786 L560 716 L700 730 L850 652 L990 664 L1140 588 L1320 520';
+---
+
+<div class="bg-data" aria-hidden="true">
+  <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" focusable="false">
+    <defs>
+      <marker id="bg-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+        <path d="M0 0 L10 5 L0 10 z" fill="currentColor" />
+      </marker>
+    </defs>
+
+    <!-- Sources: three database cylinders -->
+    <g class="d-sys">
+      {
+        [170, 262, 354].map((y) => (
+          <g>
+            <ellipse cx="92" cy={y - 18} rx="26" ry="8" />
+            <path d={`M66 ${y - 18} V${y + 14} A26 8 0 0 0 118 ${y + 14} V${y - 18}`} />
+            <path d={`M66 ${y - 2} A26 8 0 0 0 118 ${y - 2}`} />
+          </g>
+        ))
+      }
+    </g>
+
+    <!-- Flows: sources to warehouse, warehouse to dashboard -->
+    <g class="d-flow">
+      <path d="M122 160 C 300 160, 360 240, 520 252" />
+      <path d="M122 262 C 280 262, 380 262, 520 266" />
+      <path d="M122 354 C 300 354, 360 290, 520 280" />
+      <path d="M660 266 C 780 266, 820 214, 960 214" marker-end="url(#bg-arrow)" />
+    </g>
+
+    <!-- Warehouse -->
+    <g class="d-sys">
+      <rect x="524" y="226" width="132" height="80" rx="10" />
+      <path d="M524 252 H656 M524 280 H656" />
+    </g>
+    <text class="d-label" x="540" y="216">ETL · SQL</text>
+
+    <!-- Dashboard panel with pulsing bars -->
+    <g class="d-sys">
+      <rect x="966" y="150" width="236" height="150" rx="12" />
+      <path d="M986 176 H1060" />
+    </g>
+    <g class="d-bars">
+      <rect x="992" y="222" width="20" height="60" rx="3" />
+      <rect x="1026" y="200" width="20" height="82" rx="3" />
+      <rect x="1060" y="236" width="20" height="46" rx="3" />
+      <rect x="1094" y="190" width="20" height="92" rx="3" />
+      <rect x="1128" y="212" width="20" height="70" rx="3" />
+      <rect x="1162" y="180" width="20" height="102" rx="3" />
+    </g>
+
+    <!-- Donut -->
+    <g class="d-donut-track"><circle cx="1290" cy="402" r="38" /></g>
+    <g class="d-donut"><circle cx="1290" cy="402" r="38" pathLength="100" /></g>
+
+    <!-- Scatter cluster -->
+    <g class="d-dots">
+      <circle cx="232" cy="520" r="4" />
+      <circle cx="262" cy="498" r="3" />
+      <circle cx="290" cy="532" r="5" />
+      <circle cx="318" cy="486" r="3" />
+      <circle cx="342" cy="510" r="4" />
+      <circle cx="372" cy="470" r="3" />
+      <circle cx="398" cy="494" r="4" />
+    </g>
+
+    <!-- Faint axis and gridlines for the KPI chart -->
+    <g class="d-axis">
+      <path d="M100 840 H1360" />
+      <path d="M100 560 H1360 M100 700 H1360" stroke-dasharray="4 10" />
+    </g>
+
+    <!-- KPI line: draws itself, a marker rides it -->
+    <path class="d-kpi" d={kpi} pathLength="1" />
+    <circle class="d-kpi-dot" r="5">
+      <animateMotion dur="7s" repeatCount="indefinite" path={kpi} />
+    </circle>
+    <text class="d-label d-label-accent" x="1258" y="496">KPI +18.4%</text>
+  </svg>
+</div>

@@ -78,6 +78,8 @@ body {
   color: var(--text);
   font: 400 16px/1.65 var(--font-body);
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 img {
   display: block;
@@ -146,7 +148,8 @@ textarea {
   padding-block: clamp(64px, 9vw, 112px);
 }
 .section.alt {
-  background: var(--bg-2);
+  /* Slightly see-through so the data background shows faintly behind alternate sections. */
+  background: color-mix(in srgb, var(--bg-2) 82%, transparent);
   border-block: 1px solid var(--line);
 }
 
@@ -1455,4 +1458,161 @@ h2.fit {
 /* Author display rules must not un-hide elements with the hidden attribute. */
 [hidden] {
   display: none !important;
+}
+
+/* Text over the data background: a soft halo in the page colour keeps glyph edges crisp where
+   background lines pass behind them. */
+main :is(h1, h2, h3, h4, p, li, dt, dd, figcaption, label, .eyebrow, .kind),
+.footer p {
+  text-shadow:
+    0 0 1px var(--bg),
+    0 0 6px var(--bg),
+    0 0 12px var(--bg);
+}
+/* Text outside cards sits straight on the data background, so it uses pure white (dark theme)
+   or pure black (light theme) for the strongest contrast. Cards keep the softer theme colours. */
+main > section,
+.footer {
+  --text: #ffffff;
+  --muted: #ffffff;
+}
+:root[data-theme='light'] main > section:not(.on-dark),
+:root[data-theme='light'] .footer {
+  --text: #000000;
+  --muted: #000000;
+}
+:root .project,
+:root .cards li {
+  --text: #e8edf2;
+  --muted: #93a1b0;
+}
+:root[data-theme='light'] .project,
+:root[data-theme='light'] .cards li {
+  --text: #141a21;
+  --muted: #55616e;
+}
+
+/* Projects: the section is see-through and each card uses the same see-through fill as the
+   alternate sections (e.g. Expertise), so the data background shows faintly behind the cards. */
+#projects.section.alt {
+  background: transparent;
+}
+.project {
+  background: color-mix(in srgb, var(--bg-2) 82%, transparent);
+}
+
+/* Data background (src/components/DataBackground.astro): a fixed, decorative SVG layer behind the page. */
+.bg-data {
+  opacity: 0.6;
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  color: var(--muted);
+}
+.bg-data svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.bg-data g,
+.bg-data path,
+.bg-data rect,
+.bg-data circle,
+.bg-data ellipse {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+main,
+.footer {
+  position: relative;
+  z-index: 1;
+}
+.bg-data .d-sys {
+  opacity: 0.22;
+}
+.bg-data .d-axis {
+  opacity: 0.14;
+}
+.bg-data .d-flow {
+  opacity: 0.3;
+  stroke-dasharray: 6 10;
+  animation: bg-drift 18s linear infinite;
+}
+.bg-data .d-bars rect {
+  fill: currentColor;
+  stroke: none;
+  opacity: 0.2;
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: bg-bar 4.8s ease-in-out infinite;
+}
+.bg-data .d-bars rect:nth-child(2) { animation-delay: -0.8s; }
+.bg-data .d-bars rect:nth-child(3) { animation-delay: -1.6s; }
+.bg-data .d-bars rect:nth-child(4) { animation-delay: -2.4s; }
+.bg-data .d-bars rect:nth-child(5) { animation-delay: -3.2s; }
+.bg-data .d-bars rect:nth-child(6) { animation-delay: -4s; }
+.bg-data .d-donut-track {
+  opacity: 0.14;
+  stroke-width: 10;
+}
+.bg-data .d-donut circle {
+  stroke: var(--accent);
+  stroke-width: 10;
+  stroke-linecap: butt;
+  stroke-dasharray: 64 36;
+  opacity: 0.28;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bg-spin 40s linear infinite;
+}
+.bg-data .d-dots circle {
+  fill: currentColor;
+  stroke: none;
+  opacity: 0.3;
+  animation: bg-twinkle 3.6s ease-in-out infinite;
+}
+.bg-data .d-dots circle:nth-child(2n) { animation-delay: -1.2s; }
+.bg-data .d-dots circle:nth-child(3n) { animation-delay: -2.4s; }
+.bg-data .d-kpi {
+  stroke: var(--accent);
+  stroke-width: 2;
+  opacity: 0.42;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: bg-draw 7s linear infinite;
+}
+.bg-data .d-kpi-dot {
+  fill: var(--accent);
+  stroke: none;
+  opacity: 0.6;
+}
+.bg-data .d-label {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  fill: currentColor;
+  stroke: none;
+  opacity: 0.34;
+}
+.bg-data .d-label-accent {
+  fill: var(--accent);
+  opacity: 0.5;
+}
+@keyframes bg-drift { to { stroke-dashoffset: -160; } }
+@keyframes bg-bar { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.55); } }
+@keyframes bg-spin { to { transform: rotate(360deg); } }
+@keyframes bg-twinkle { 0%, 100% { opacity: 0.34; } 50% { opacity: 0.1; } }
+@keyframes bg-draw { 0% { stroke-dashoffset: 1; } 85%, 100% { stroke-dashoffset: 0; } }
+@media (max-width: 760px) {
+  .bg-data { opacity: 0.4; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bg-data * { animation: none !important; }
+  .bg-data .d-kpi { stroke-dashoffset: 0; }
+  .bg-data .d-kpi-dot { display: none; }
 }
