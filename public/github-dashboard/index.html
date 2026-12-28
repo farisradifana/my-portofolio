@@ -43,7 +43,7 @@
   .kpi .v { font-size: 26px; font-weight: 650; font-variant-numeric: tabular-nums; }
   .kpi .k { color: var(--muted); font-size: 13px; }
   .layout { display: grid; grid-template-columns: 290px 1fr; gap: 20px; padding: 8px 32px 40px; align-items: start; }
-  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+  @media (max-width: 860px) { .layout { grid-template-columns: minmax(0, 1fr); } }
   aside { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px; position: sticky; top: 12px; }
   aside h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); margin: 4px 4px 10px; }
   .cat { display: grid; grid-template-columns: 12px 1fr auto; gap: 8px; align-items: center; width: 100%; padding: 7px 8px; border: 0; background: none; color: inherit; font: inherit; text-align: left; border-radius: 7px; cursor: pointer; }
@@ -53,6 +53,15 @@
   .cat .n { color: var(--muted); font-variant-numeric: tabular-nums; }
   .cat .bar { grid-column: 2 / 4; height: 4px; border-radius: 2px; background: var(--line); overflow: hidden; margin-top: -2px; }
   .cat .bar i { display: block; height: 100%; border-radius: 2px; }
+  /* Phones: the category list stays pinned with its desktop look. It sits flush at the top on a
+     solid background (the shadow fills the strip above it), so no repo card shows around or
+     through it; the cards scroll out of sight under its bottom edge. Capped at 60% of the screen. */
+  @media (max-width: 860px) {
+    aside { top: 0; z-index: 10; background: var(--panel); border-radius: 0 0 10px 10px;
+            box-shadow: 0 -40px 0 var(--bg), 0 8px 16px rgb(0 0 0 / .45);
+            max-height: 60dvh; overflow-y: auto; overscroll-behavior: contain; padding: 10px 14px; }
+    aside .cat { padding: 5px 8px; }
+  }
   .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
   .tabs { display: inline-flex; background: var(--panel); border: 1px solid var(--line); border-radius: 9px; padding: 3px; }
   .tabs button { border: 0; background: none; color: var(--muted); font: inherit; padding: 6px 12px; border-radius: 6px; cursor: pointer; }
