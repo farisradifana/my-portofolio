@@ -205,7 +205,7 @@ const fmt = new Intl.NumberFormat(lang === 'id' ? 'id-ID' : 'en-US');
           projects.map((p) => {
             const external = p.href?.startsWith('http');
             return (
-              <li class:list={['project', 'reveal', { featured: p.gallery || p.subprojects }]}>
+              <li class:list={['project', 'reveal', { featured: p.gallery || p.subprojects || p.goal }]}>
                 <span class="kind">{p.kind}</span>
                 <h3>{p.title}</h3>
                 <p>{p.text}</p>

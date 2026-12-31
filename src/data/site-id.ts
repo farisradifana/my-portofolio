@@ -461,6 +461,32 @@ export const projectTextId: Record<string, ProjectText> = {
     note: 'Juga dilengkapi program referral dan area admin untuk pembayaran, kosakata, arcade, video dan marketing.',
     linkLabel: 'Kunjungi kata10.id',
   },
+  'Radifan AI Agent': {
+    kind: 'Asisten multi-agent pribadi di Telegram · 2026',
+    text: 'Asisten pribadi yang berjalan sebagai tim tiga bot Telegram. Satu orchestrator membaca pesan saya, mendelegasikan pekerjaan ke dua coding agent, Claude Code dan Antigravity, lalu melaporkan hasilnya di grup. Asisten ini juga memantau server saya dan mencadangkan memorinya sendiri.',
+    goal: 'Menyerahkan pekerjaan nyata dari ponsel: minta dengan bahasa Indonesia biasa, ikuti setiap langkah di chat, dan hentikan kapan saja.',
+    infrastructure: [
+      'n8n di VPS Ubuntu, di-deploy dengan Coolify, menerima pesan Telegram dan menjalankan orchestrator sepanjang waktu.',
+      'Bridge Node.js dan TypeScript di PC saya menjalankan command-line tool Claude Code dan Antigravity. n8n mengaksesnya lewat Cloudflare Tunnel dengan shared secret.',
+      'Supabase PostgreSQL menyimpan riwayat chat dan fakta jangka panjang, sehingga agent mengingat pekerjaan sebelumnya.',
+      'Monitor Python read-only di VPS melaporkan kesehatan server dan status keamanannya.',
+    ],
+    flow: [
+      'Saya mengirim pesan di grup Telegram. Hanya pengguna di allow-list yang dijawab.',
+      'Orchestrator memuat memorinya, lalu menjawab langsung atau memilih agent untuk tugas itu.',
+      'Agent bekerja di PC dan mengirim kabar mulai, hasil atau peringatan dengan nama botnya sendiri.',
+      'Orchestrator membaca hasilnya dan memutuskan: langkah berikutnya, agent lain, atau selesai. Batas langkah mencegah loop tanpa akhir.',
+      'Ringkasan akhir dalam bahasa Indonesia menutup tugas.',
+    ],
+    automation: [
+      'Setiap Minggu pukul 02.00 memori asisten diekspor dan diunggah ke Google Drive, dengan konfirmasi di Telegram. Aplikasi hanya bisa mengakses file yang dibuatnya sendiri.',
+      'Penyimpanan database dicek setiap enam jam, dan peringatan ruang menipis dikirim ke Telegram.',
+      'Perintah chat melaporkan beban server, disk dan container, keamanan firewall dan login, pemakaian memori, serta batas model.',
+      'Perintah stop langsung menghentikan agent yang sedang berjalan, termasuk proses yang dimulainya.',
+    ],
+    note: 'Sistem untuk satu pemilik: botnya privat, dan tautan membuka halaman informasi publik beserta kebijakan privasi dan ketentuannya. Jika PC offline, orchestrator tetap menjawab dan memberi tahu.',
+    linkLabel: 'Kunjungi agent.farisradifana.my.id',
+  },
   'AI Job Apply Automation': {
     kind: 'CLI Python dengan browser agent · 2026',
     text: 'Mencari lowongan, menilainya terhadap kriteria kandidat, memverifikasi setiap lowongan di halaman lamaran aslinya dan mencatat setiap hasil di tracker. Lamaran baru dihitung terkirim setelah halaman konfirmasi terlihat.',
