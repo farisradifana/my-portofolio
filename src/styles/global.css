@@ -1257,6 +1257,31 @@ form.contact {
   color: var(--text);
 }
 
+/* Privacy policy and terms: one readable column. */
+.legal h1 {
+  margin-top: 16px;
+  font-size: clamp(32px, 5vw, 48px);
+}
+.legal h2 {
+  margin-top: 40px;
+  font-size: 22px;
+}
+.legal h2 + p,
+.legal ul {
+  max-width: 68ch;
+  margin-top: 12px;
+}
+.legal ul {
+  padding-left: 20px;
+  list-style: disc;
+}
+.legal li + li {
+  margin-top: 8px;
+}
+.legal a {
+  overflow-wrap: anywhere;
+}
+
 /* Reveal on scroll. Only hidden when JS is running, so no-JS visitors see everything. */
 .js .reveal {
   opacity: 0;

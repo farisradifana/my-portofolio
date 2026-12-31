@@ -7,7 +7,8 @@ import DataBackground from '../components/DataBackground.astro';
 import { site } from '../data/site';
 import { getContent } from '../data/content';
 import { socials } from '../data/socials';
-import { type Lang, langs, ui } from '../i18n/ui';
+import { legalPath } from '../data/legal';
+import { type Lang, homePath, langs, ui } from '../i18n/ui';
 
 interface Props {
   title?: string;
@@ -18,8 +19,10 @@ interface Props {
   lang?: Lang;
   /** Path of this page in every language; adds hreflang links and the language switch. */
   alternates?: Record<Lang, string>;
+  /** schema.org type of this page. */
+  pageType?: 'ProfilePage' | 'WebPage';
 }
-const { title = site.title, description = site.description, path, noindex = false, lang = 'en', alternates } = Astro.props;
+const { title = site.title, description = site.description, path, noindex = false, lang = 'en', alternates, pageType = 'ProfilePage' } = Astro.props;
 const t = ui[lang];
 const { nav } = getContent(lang);
 const canonical = new URL(path ?? alternates?.[lang] ?? '/', site.url).href;
@@ -43,12 +46,12 @@ const jsonLd = {
       sameAs: socials.filter((s) => s.href.startsWith('https://')).map((s) => s.href),
     },
     {
-      '@type': 'ProfilePage',
-      '@id': `${site.url}/#profile`,
+      '@type': pageType,
+      '@id': pageType === 'ProfilePage' ? `${site.url}/#profile` : canonical,
       url: canonical,
       name: title,
       inLanguage: lang,
-      mainEntity: { '@id': `${site.url}/#person` },
+      [pageType === 'ProfilePage' ? 'mainEntity' : 'publisher']: { '@id': `${site.url}/#person` },
     },
   ],
 };
@@ -104,7 +107,7 @@ const jsonLd = {
     <DataBackground />
     <header class="nav">
       <div class="wrap">
-        <a class="brand" href={`${alternates?.[lang] ?? '/'}#home`} aria-label={`${site.name}, ${t.homeLabel}`}>F<span>R</span></a>
+        <a class="brand" href={`${homePath[lang]}#home`} aria-label={`${site.name}, ${t.homeLabel}`}>F<span>R</span></a>
         <nav aria-label={t.primaryNav}>
           <ul class="nav-links" id="nav-links">
             {nav.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
@@ -147,6 +150,13 @@ const jsonLd = {
     <footer class="footer">
       <div class="wrap">
         <p>© {new Date().getFullYear()} {site.name} · Kulon Progo, Special Region of Yogyakarta, Indonesia</p>
+        <nav aria-label={t.legal.nav}>
+          <ul>
+            <li><a href={homePath[lang]}>{t.legal.home}</a></li>
+            <li><a href={legalPath.privacy[lang]}>{t.legal.privacy}</a></li>
+            <li><a href={legalPath.terms[lang]}>{t.legal.terms}</a></li>
+          </ul>
+        </nav>
         <a href="#main" class="btn btn-ghost"><Icon name="arrow-up" />{t.backToTop}</a>
       </div>
     </footer>

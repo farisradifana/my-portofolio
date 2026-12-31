@@ -13,4 +13,24 @@
   <url>
     <loc>https://farisradifana.my.id/github-dashboard/</loc>
   </url>
+  <url>
+    <loc>https://farisradifana.my.id/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://farisradifana.my.id/privacy/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://farisradifana.my.id/id/privacy/" />
+  </url>
+  <url>
+    <loc>https://farisradifana.my.id/id/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://farisradifana.my.id/privacy/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://farisradifana.my.id/id/privacy/" />
+  </url>
+  <url>
+    <loc>https://farisradifana.my.id/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://farisradifana.my.id/terms/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://farisradifana.my.id/id/terms/" />
+  </url>
+  <url>
+    <loc>https://farisradifana.my.id/id/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://farisradifana.my.id/terms/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://farisradifana.my.id/id/terms/" />
+  </url>
 </urlset>

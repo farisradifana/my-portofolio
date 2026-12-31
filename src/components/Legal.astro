@@ -1,0 +1,37 @@
+---
+// Privacy policy and terms pages. The text lives in src/data/legal.ts.
+import Base from '../layouts/Base.astro';
+import { type LegalKey, legal, legalPath, updated } from '../data/legal';
+import { site } from '../data/site';
+import { type Lang, ui } from '../i18n/ui';
+
+interface Props {
+  page: LegalKey;
+  lang: Lang;
+}
+const { page, lang } = Astro.props;
+const t = ui[lang];
+const doc = legal[page][lang];
+const date = new Intl.DateTimeFormat(lang === 'id' ? 'id-ID' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(updated));
+---
+
+<Base lang={lang} title={`${doc.title} | ${site.name}`} description={doc.description} alternates={legalPath[page]} pageType="WebPage">
+  <section class="section legal" aria-labelledby="legal-title">
+    <div class="wrap">
+      <p class="eyebrow">{t.legal.updated} <time datetime={updated}>{date}</time></p>
+      <h1 id="legal-title">{doc.title}</h1>
+      <p class="lede">{doc.intro}</p>
+      {
+        doc.sections.map((s) => (
+          <>
+            <h2>{s.heading}</h2>
+            {s.text && <p>{s.text}</p>}
+            {s.items && <ul>{s.items.map((x) => <li>{x}</li>)}</ul>}
+          </>
+        ))
+      }
+      <h2>{t.contact.eyebrow}</h2>
+      <p>{t.legal.questions} <a href={`mailto:${site.email}`}>{site.email}</a></p>
+    </div>
+  </section>
+</Base>
