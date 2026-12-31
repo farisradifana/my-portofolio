@@ -155,6 +155,19 @@ describe('sync-tracker', () => {
     expect(parseApplications(applications).ok).toBe(true);
   });
 
+  it('shows an offer after an interview, and keeps it when the posting closes', () => {
+    const csv = [
+      header,
+      '2026-11-01,Telco A,Analyst,88,APPLIED,Mokahr,,,,,,',
+      '2026-11-05,Telco A,Analyst,88,APPLIED,Mokahr,,,,OUTCOME:INTERVIEW_INVITE — Talk,,',
+      '2026-11-08,Telco A,Analyst,88,APPLIED,Mokahr,,,,OUTCOME:OFFER — onboarding documents requested,,',
+      '2026-11-09,Telco A,Analyst,88,APPLIED,Mokahr,,,,OUTCOME:UNCLEAR — job closed: posting expired,,',
+    ].join('\n');
+    const { applications } = mapTracker(parseCsv(csv));
+    expect(applications.map((a) => [a.company, a.status, a.last_update])).toEqual([['Telco A', 'Offer', '2026-11-08']]);
+    expect(parseApplications(applications).ok).toBe(true);
+  });
+
   it('marks an expired posting Closed without hiding a real reply', () => {
     const csv = [
       header,

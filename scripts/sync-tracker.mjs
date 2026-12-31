@@ -17,9 +17,11 @@ const TIMEOUT_MS = 15_000;
 // Same value as OUTCOME_PREFIX in ai-job-apply's models.py.
 const OUTCOME_PREFIX = 'OUTCOME:';
 // Reply classes from ai-job-apply's inbox.py that move an application to another status.
+// OFFER is not one of them: it is recorded by hand once the employer selects the candidate.
 const REPLY_STATUS = new Map([
   ['INTERVIEW_INVITE', 'Interview'],
   ['ASSESSMENT', 'Assessment'],
+  ['OFFER', 'Offer'],
   ['REJECTION', 'Rejected'],
 ]);
 // An UNCLEAR reply whose text starts with this means the posting expired or was
