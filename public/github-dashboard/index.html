@@ -53,14 +53,18 @@
   .cat .n { color: var(--muted); font-variant-numeric: tabular-nums; }
   .cat .bar { grid-column: 2 / 4; height: 4px; border-radius: 2px; background: var(--line); overflow: hidden; margin-top: -2px; }
   .cat .bar i { display: block; height: 100%; border-radius: 2px; }
-  /* Phones: the category list stays pinned with its desktop look. It sits flush at the top on a
-     solid background (the shadow fills the strip above it), so no repo card shows around or
-     through it; the cards scroll out of sight under its bottom edge. Capped at 60% of the screen. */
+  /* Phones: the category list stays pinned with every row stacked and visible, and never scrolls
+     inside itself. It sits flush at the top on a solid background so no repo card shows around it.
+     Row spacing follows the screen height (svh, so it does not jump when the browser bar hides). */
   @media (max-width: 860px) {
-    aside { top: 0; z-index: 10; background: var(--panel); border-radius: 0 0 10px 10px;
-            box-shadow: 0 -40px 0 var(--bg), 0 8px 16px rgb(0 0 0 / .45);
-            max-height: 60dvh; overflow-y: auto; overscroll-behavior: contain; padding: 10px 14px; }
-    aside .cat { padding: 5px 8px; }
+    aside { top: 0; z-index: 10; border-radius: 0 0 10px 10px; padding: 8px 14px;
+            box-shadow: 0 -40px 0 var(--bg), 0 8px 16px rgb(0 0 0 / .45); }
+    aside h2 { margin: 2px 8px 8px; font-size: 12px; }
+    aside .cat { padding: clamp(1px, calc(2svh - 9px), 7px) 8px; row-gap: 6px; line-height: 1.25; }
+  }
+  /* Phones held sideways: too short for 11 stacked rows, so they stack in three columns. */
+  @media (max-width: 860px) and (max-height: 500px) {
+    #cats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 8px; }
   }
   .toolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
   .tabs { display: inline-flex; background: var(--panel); border: 1px solid var(--line); border-radius: 9px; padding: 3px; }
