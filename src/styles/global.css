@@ -338,6 +338,32 @@ h3 {
 .menu-btn {
   display: none;
 }
+/* Labels in the bar never break onto a second line. */
+.nav-cta,
+.nav-links a {
+  white-space: nowrap;
+}
+.nav-actions {
+  flex-shrink: 0;
+}
+/* Narrow desktop, including phones in "desktop site" mode (980px): tighter spacing so it all fits. */
+@media (min-width: 960px) and (max-width: 1139px) {
+  .nav .wrap {
+    gap: 12px;
+  }
+  .nav-links {
+    gap: 0;
+  }
+  .nav-links a {
+    padding-inline: 8px;
+  }
+  .nav-actions {
+    gap: 4px;
+  }
+  .nav-cta {
+    padding-inline: 14px;
+  }
+}
 @media (max-width: 959px) {
   .menu-btn {
     display: grid;
