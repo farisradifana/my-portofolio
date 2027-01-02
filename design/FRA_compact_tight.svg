@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" width="1024" height="1024">
+  <defs>
+    <!-- Mask for F: slices right end of F's top bar along A's outer arch + 14px gap -->
+    <mask id="mask-f">
+      <rect x="0" y="0" width="360" height="360" fill="white"/>
+      <circle cx="250" cy="110" r="112" fill="black"/>
+    </mask>
+
+    <!-- Mask for A: slices A's left arch & crossbar cleanly along R's outer contour + 14px gap -->
+    <mask id="mask-a">
+      <rect x="0" y="0" width="360" height="360" fill="white"/>
+      <!-- R's outer bowl expanded by 14px: center (154, 178), r = 94 + 14 = 108 -->
+      <path d="M 76 70 L 154 70 A 108 108 0 0 1 154 286 L 76 286 Z" fill="black"/>
+      <!-- R's outer right leg expanded by 14px -->
+      <path d="M 150 220 L 245 220 L 264 360 L 150 360 Z" fill="black"/>
+    </mask>
+  </defs>
+
+  <!-- LETTER F (Pure White #FFFFFF) -->
+  <g fill="#FFFFFF">
+    <!-- Vertical stem -->
+    <rect x="12" y="12" width="62" height="336"/>
+    <!-- Top bar, cleanly curved-sliced by A's outer arch -->
+    <rect x="12" y="12" width="240" height="58" mask="url(#mask-f)"/>
+    <!-- Middle bar: semicircular right cap (center 154,178, r=30) concentric with R's inner bowl (r=44) -> exact 14px gap -->
+    <path d="M 12 148 L 154 148 A 30 30 0 0 1 154 208 L 12 208 Z"/>
+  </g>
+
+  <!-- LETTER R (Warm Gold #C9A227) -->
+  <path fill="#C9A227" fill-rule="evenodd" d="
+    M 90 84
+    L 154 84
+    A 94 94 0 0 1 224 241
+    C 241 268, 248 296, 248 328
+    L 248 348
+    L 188 348
+    L 188 326
+    C 188 292, 174 272, 148 272
+    L 148 348
+    L 90 348
+    L 90 222
+    L 154 222
+    A 44 44 0 0 0 154 134
+    L 90 134
+    Z
+  "/>
+
+  <!-- LETTER A (Warm Gold #C9A227) -->
+  <g fill="#C9A227" mask="url(#mask-a)">
+    <path fill-rule="evenodd" d="
+      M 152 110
+      A 98 98 0 0 1 348 110
+      L 348 348
+      L 286 348
+      L 286 208
+      L 214 208
+      L 214 148
+      L 286 148
+      L 286 110
+      A 36 36 0 0 0 214 110
+      L 214 136
+      L 152 136
+      Z
+    "/>
+  </g>
+</svg>
