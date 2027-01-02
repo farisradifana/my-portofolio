@@ -257,12 +257,18 @@ h3 {
   height: 100%;
 }
 .brand {
-  font: 600 20px/1 var(--font-display);
-  text-decoration: none;
-  letter-spacing: 0.02em;
+  flex-shrink: 0;
+  /* The logo tile has the dark page colour, so on the dark theme only the letters show:
+     pull the tile left to line the letters up with the content. */
+  margin-left: -6px;
 }
-.brand span {
-  color: var(--accent-ink);
+.brand img {
+  display: block;
+  width: 44px;
+  height: 44px;
+}
+:root[data-theme='light'] .brand {
+  margin-left: 0;
 }
 .nav-links {
   display: flex;

@@ -26,6 +26,8 @@ const { title = site.title, description = site.description, path, noindex = fals
 const t = ui[lang];
 const { nav } = getContent(lang);
 const canonical = new URL(path ?? alternates?.[lang] ?? '/', site.url).href;
+// Logo for the browser tab and the nav bar. Raise v when the file changes: browsers cache tab icons for long.
+const logo = '/favicon.svg?v=2';
 const ogImage = new URL('/og.png', site.url).href;
 
 const jsonLd = {
@@ -66,7 +68,7 @@ const jsonLd = {
     <meta name="description" content={description} />
     {noindex ? <meta name="robots" content="noindex, nofollow" /> : <link rel="canonical" href={canonical} />}
     <meta name="theme-color" content="#0b0f14" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href={logo} type="image/svg+xml" />
     <link rel="preload" href={groteskUrl} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={interUrl} as="font" type="font/woff2" crossorigin />
     <script is:inline src="/theme-init.js"></script>
@@ -107,7 +109,7 @@ const jsonLd = {
     <DataBackground />
     <header class="nav">
       <div class="wrap">
-        <a class="brand" href={`${homePath[lang]}#home`} aria-label={`${site.name}, ${t.homeLabel}`}>F<span>R</span></a>
+        <a class="brand" href={`${homePath[lang]}#home`} aria-label={`${site.name}, ${t.homeLabel}`}><img src={logo} width="44" height="44" alt="" /></a>
         <nav aria-label={t.primaryNav}>
           <ul class="nav-links" id="nav-links">
             {nav.map((item) => <li><a href={item.href}>{item.label}</a></li>)}
